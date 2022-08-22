@@ -1,0 +1,58 @@
+.swiper-pagination-solutions,
+.swiper-pagination-team,
+.swiper-pagination-last-news {
+  text-align: center;
+  padding-top: 30px;
+}
+
+.swiper-pagination-bullet {
+  transition: all 0.3s ease-in-out;
+  width: 9px;
+  height: 9px;
+  text-align: center;
+  line-height: 9px;
+  font-size: 12px;
+  color: #000;
+  opacity: 1;
+  background: #63b3a47d;
+}
+
+.swiper-pagination-bullet-active {
+  color: #fff;
+  width: 30px;
+  height: 9px;
+  border-radius: 999px !important;
+  background: #63b3a4;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  position: relative;
+  width: 90px;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  display: none;
+}
+
+.dropdown::before {
+  content: url("../assets/chevron-down.svg");
+  pointer-events: none;
+  position: relative;
+  right: -95%;
+  bottom: -35px;
+}
+
+footer {
+  border-bottom-width: 10px;
+  border-style: solid;
+  border-image: linear-gradient(111.96deg,
+      #2d3a57 21.67%,
+      #2a5873 38%,
+      #26889f 60.93%,
+      #2e8ea0 63.74%,
+      #4ba2a2 75.36%,
+      #5dafa3 85.43%,
+      #63b3a4 92.76%) 10 stretch stretch;
+}

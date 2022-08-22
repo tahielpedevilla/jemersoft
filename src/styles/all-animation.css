@@ -1,0 +1,59 @@
+/* Hover underline animation */
+.hover-underline-animation {
+    display: inline-block;
+    position: relative;
+}
+
+.hover-underline-animation:after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.hover-underline-animation:hover:after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* Marquee animation */
+.marquee {
+    overflow-x: hidden;
+}
+
+.marquee-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    min-width: 100%;
+}
+
+.marquee-partners {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    animation: slide-left 32s linear infinite;
+}
+
+@media (max-width: 600px) {
+    .marquee-partners {
+        animation: slide-left 22s linear infinite;
+    }
+}
+
+@keyframes slide-left {
+    from {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+
+    to {
+        -webkit-transform: translateX(-100%);
+        transform: translateX(-100%);
+    }
+}

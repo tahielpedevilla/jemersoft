@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
+      rel="stylesheet">
+
+    <link href="/dist/output.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="./styles/custom.css">
+    <link rel="stylesheet" href="./styles/all-animation.css">
+
+    <script src="./lib/main.js"></script>
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <title>Novedades - Jemersoft</title>
+  </head>
+
+
+
+  <body class="antialiased min-h-full">
+    <header class="w-full top-0 left-0 fixed">
+      <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
+        <a href="#inicio">
+          <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+        </a>
+        <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
+          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+            href="#">Soluciones</a>
+          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+            href="#">Conocenos</a>
+          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+            href="#">Casos de exito</a>
+          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+            href="#">Blog</a>
+          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+            href="#">Join Us</a>
+          <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
+            Partner</a>
+        </nav>
+        <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M10.1484 11.5836C10.1484 11.4253 10.2768 11.2969 10.4352 11.2969L21.3317 11.2969C21.4901 11.2969 21.6185 11.4253 21.6185 11.5836C21.6185 11.742 21.4901 11.8704 21.3317 11.8704L10.4352 11.8704C10.2768 11.8704 10.1484 11.742 10.1484 11.5836Z"
+              fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M10.1484 15.8805C10.1484 15.7221 10.2768 15.5937 10.4352 15.5937L21.3317 15.5937C21.4901 15.5937 21.6185 15.7221 21.6185 15.8805C21.6185 16.0389 21.4901 16.1673 21.3317 16.1673L10.4352 16.1673C10.2768 16.1673 10.1484 16.0389 10.1484 15.8805Z"
+              fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M10.1484 20.1852C10.1484 20.0268 10.2768 19.8984 10.4352 19.8984L21.3317 19.8984C21.4901 19.8984 21.6185 20.0268 21.6185 20.1852C21.6185 20.3436 21.4901 20.4719 21.3317 20.4719L10.4352 20.4719C10.2768 20.4719 10.1484 20.3436 10.1484 20.1852Z"
+              fill="white" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
+      <div class="container px-6 mx-auto">
+        <div class="flex flex-col">
+          <div class="flex flex-row justify-between items-center mt-8">
+            <a href="#inicio">
+              <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+            </a>
+            <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
+                <path d="M21.4448 21.4479L11.5453 11.5484" stroke="white" stroke-width="0.875" stroke-linecap="round" />
+                <path d="M21.4547 11.5484L11.5552 21.4479" stroke="white" stroke-width="0.875" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <nav class="justify-between gap-4 flex flex-col mt-12 text-white text-[25px]">
+            <a class="font-light" href="#">Que hacemos</a>
+            <a class="font-light" href="#">Servicios</a>
+            <a class="font-light" href="#">
+              Partners
+            </a>
+            <a class="font-light" href="#">Casos de exito</a>
+            <a class="font-light" href="#">Blog</a>
+            <a class="font-light" href="#">Join Us</a>
+            <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
+              href="#">Let's
+              Partner</a>
+          </nav>
+          <div class="flex flex-col text-white gap-7 mt-20">
+            <a href="#" class="text-[15px] font-light underline underline-offset-4">+54 351 2950532</a>
+            <a href="#" class="text-[15px] font-light underline underline-offset-4">contacto@jemersoft.com</a>
+            <div class="flex flex-row items-center gap-4">
+              <a href="#" class="text-xs font-normal">Facebook</a>
+              <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
+                  fill="white" />
+              </svg>
+              <a href="#" class="text-xs font-normal">Linkedin</a>
+              <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
+                  fill="white" />
+              </svg>
+              <a href="#" class="text-xs font-normal">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <main class="h-full w-full">
+      <section class="bg-[#EEEEEE] pt-10 font-montserrat">
+        <div class="container px-6 mx-auto flex flex-col">
+          <h1 class="text-[#2D3A57] font-semibold leading-none mt-28 text-[40px] lg:text-[90px]">
+            Novedades</h1>
+          <p class="text-[#363636] text-[15px] lg:text-lg">Entérate de todo lo que está pasando en el ecosistema
+            Jemersoft</p>
+        </div>
+      </section>
+      <section class="bg-white -mt-16 pt-10 font-montserrat">
+        <div class="container mt-14 px-6 mx-auto">
+          <div class="flex flex-row justify-between">
+            <div class="flex flex-row gap-5">
+              <button class="bg-[#2D3A57] px-3 rounded-full">
+                <span class="text-xs text-white">Todos</span>
+                <span class="text-[9px] text-[#CCCCCC]">351</span>
+              </button>
+              <button class="bg-white px-3 rounded-full">
+                <span class="text-xs text-black">Tecnologia</span>
+                <span class="text-[9px] text-[#CCCCCC]">23</span>
+              </button>
+              <button class="bg-white px-3 rounded-full">
+                <span class="text-xs text-black">Categoria</span>
+                <span class="text-[9px] text-[#CCCCCC]">51</span>
+              </button>
+              <button class="bg-white px-3 rounded-full">
+                <span class="text-xs text-black">Categoria</span>
+                <span class="text-[9px] text-[#CCCCCC]">51</span>
+              </button>
+              <button class="bg-white px-3 rounded-full">
+                <span class="text-xs text-black">Categoria</span>
+                <span class="text-[9px] text-[#CCCCCC]">51</span>
+              </button>
+            </div>
+            <button>
+              <img src="./assets/search.svg" alt="Search">
+            </button>
+          </div>
+          <div class="bg-[#FBFBFB] mt-12 flex flex-row items-center justify-between">
+            <img class="flex-1" src="./assets/noticias/transformacion-digital-y-organizaciones-agiles-banner.jpeg"
+              alt="Title">
+            <div class="flex flex-col min-h-full items-center justify-center flex-1">
+              <div>
+                <span class="text-[#63B3A4] text-[15px]">Tecnologia</span>
+                <span>·</span>
+                <span class="text-black text-[15px]">9 JUN 2022</span>
+              </div>
+              <h3 class="text-center mt-4 text-3xl font-semibold">Transformación digital y organizaciones ágiles (I)
+              </h3>
+              <p class="text-black font-light text-[15px] text-center mt-6 max-w-md">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam Lorem ipsum
+                dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam.
+              </p>
+              <a class="text-xl text-[#63B3A4] mt-4" href="#">Leer nota</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-white font-montserrat">
+        <div class="container mt-16 px-6 mx-auto">
+          <div class="flex flex-row justify-between items-center">
+            <h3 class="capitalize text-[25px] text-[#2D3A57]">Últimos <strong>articulos</strong></h3>
+            <div class="flex flex-row items-center justify-center">
+              <button class="swiper-button-prev mr-10">
+                <img src="./assets/arrow-left-large-gray.svg" alt="Arrow">
+              </button>
+              <button class="swiper-button-next">
+                <img src="./assets/arrow-right-large-green.svg" alt="Arrow">
+              </button>
+            </div>
+          </div>
+          <div class="swiper lastNewsSwiper mt-8">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide max-w-fit">
+                <article
+                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                  <a href="#"
+                    class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
+                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <div class="flex flex-col">
+                      <div class="flex flex-row items-center gap-1">
+                        <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
+                        <p class="font-manrope text-xs text-white">Tecnologia</p>
+                      </div>
+                      <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                        Transformación digital y organizaciones ágiles
+                      </p>
+                    </div>
+                  </a>
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article
+                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                  <a href="#"
+                    class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
+                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <div class="flex flex-col">
+                      <div class="flex flex-row items-center gap-1">
+                        <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
+                        <p class="font-manrope text-xs text-white">Tecnologia</p>
+                      </div>
+                      <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                        Transformación digital y organizaciones ágiles
+                      </p>
+                    </div>
+                  </a>
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article
+                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                  <a href="#"
+                    class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
+                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <div class="flex flex-col">
+                      <div class="flex flex-row items-center gap-1">
+                        <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
+                        <p class="font-manrope text-xs text-white">Tecnologia</p>
+                      </div>
+                      <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                        Transformación digital y organizaciones ágiles
+                      </p>
+                    </div>
+                  </a>
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article
+                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                  <a href="#"
+                    class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
+                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <div class="flex flex-col">
+                      <div class="flex flex-row items-center gap-1">
+                        <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
+                        <p class="font-manrope text-xs text-white">Tecnologia</p>
+                      </div>
+                      <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                        Transformación digital y organizaciones ágiles
+                      </p>
+                    </div>
+                  </a>
+                </article>
+              </div>
+            </div>
+          </div>
+      </section>
+      <section class="bg-white font-montserrat">
+        <div class="container mt-16 px-6 mx-auto">
+          <h3 class="capitalize text-[25px] text-[#2D3A57]">Algunos <strong>temas de la semana</strong></h3>
+          <div class="grid grid-cols-4 gap-4">
+            <article
+              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles-mobile.jpg')] bg-cover h-full w-full relative">
+              <a href="#"
+                class="bg-transparent bg-cover hover:bg-[#63B3A4]/40 h-[270px] w-[315px] flex flex-col justify-between px-5 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="bg-footer-gradient bg-blend-multiply bg-contain font-montserrat text-white">
+        <div class="container px-6 mx-auto flex flex-col lg:flex-row justify-between py-9 lg:py-16">
+          <h2 class="font-bold text-[25px] lg:text-[35px] leading-8 lg:leading-normal">
+            Suscribite a nuestras novedades
+          </h2>
+          <form
+            class="border-b border-b-white flex flex-row mt-6 lg:mt-0 flex-nowrap w-full lg:max-w-xs justify-between">
+            <input required
+              class="bg-transparent flex-1 text-white placeholder:text-white border-none focus:ring-0 pl-0" type="email"
+              placeholder="Email">
+            <button type="submit">
+              <img src="./assets/arrow-submit-newsletter.svg" alt="Arrow submit">
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-white font-montserrat h-full">
+      <div
+        class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
+        <a href="#inicio">
+          <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+        </a>
+        <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
+          <div class="flex flex-col text-2xl h-full">
+            <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+54 351
+              2950532</a>
+            <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+1 XXX
+              XXXXXX</a>
+          </div>
+          <a href="#" class="border-b-[1px] border-b-[#63B3A4] w-fit mt-6 lg:mt-0">contacto@jemersoft.com</a>
+        </div>
+        <div class="flex flex-row justify-start gap-16 lg:gap-0 lg:justify-between mt-12 lg:mt-0">
+          <div class="flex flex-col justify-start lg:justify-between">
+            <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Navegá</p>
+            <nav class="flex flex-col gap-4 h-full">
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Soluciones</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Conocenos</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Casos
+                de exito</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Blog</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Let's
+                Partner</a>
+            </nav>
+            <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs hidden lg:inline">© 2022 Jemersoft. All rights
+              reserved.</p>
+          </div>
+          <div class="flex flex-col mt-0">
+            <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Seguinos</p>
+            <div class="flex flex-col justify-start lg:justify-between gap-4">
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Facebook</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Linkedin</a>
+              <a href="#"
+                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Instagram</a>
+            </div>
+          </div>
+        </div>
+        <div class="lg:hidden w-full border-t-[.5px] border-t-[#C2C2CA] mt-12">
+          <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs text-center">© 2022 Jemersoft. All rights
+            reserved.</p>
+          <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
+        </div>
+        <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
+          <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
+            <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+              <path
+                d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
+                stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+            </svg>
+          </button>
+          <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+      let lastNewsSwiper = new Swiper(".lastNewsSwiper", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        slidesPerView: "auto",
+        spaceBetween: 45,
+        freeMode: true,
+      });
+    </script>
+  </body>
+
+</html>
