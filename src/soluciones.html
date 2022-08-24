@@ -1,322 +1,647 @@
 <!DOCTYPE html>
 <html lang="es">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
-      rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
+    rel="stylesheet">
 
-    <link href="/dist/output.css" rel="stylesheet">
+  <link href="/dist/output.css" rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
 
-    <link rel="stylesheet" href="./styles/custom.css">
-    <link rel="stylesheet" href="./styles/all-animation.css">
+  <link rel="stylesheet" href="./styles/custom.css">
+  <link rel="stylesheet" href="./styles/all-animation.css">
 
-    <script src="./lib/main.js"></script>
+  <script src="./lib/main.js"></script>
 
-    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-    <title>Soluciones - Jemersoft</title>
-  </head>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <title>Soluciones - Jemersoft</title>
+</head>
 
-
-
-  <body class="antialiased min-h-full">
-    <header class="w-full top-0 left-0 fixed">
-      <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
-        <a href="#inicio">
-          <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
-        </a>
-        <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Soluciones</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Conocenos</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Casos de exito</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Blog</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Join Us</a>
-          <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
+<body class="antialiased min-h-full">
+  <header class="w-full top-0 left-0 fixed">
+    <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
+      <a href="#inicio">
+        <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+      </a>
+      <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
+        <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          href="#">Soluciones</a>
+        <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          href="#">Conocenos</a>
+        <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          href="#">Casos de exito</a>
+        <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          href="#">Blog</a>
+        <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          href="#">Join Us</a>
+        <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
+          Partner</a>
+      </nav>
+      <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M10.1484 11.5836C10.1484 11.4253 10.2768 11.2969 10.4352 11.2969L21.3317 11.2969C21.4901 11.2969 21.6185 11.4253 21.6185 11.5836C21.6185 11.742 21.4901 11.8704 21.3317 11.8704L10.4352 11.8704C10.2768 11.8704 10.1484 11.742 10.1484 11.5836Z"
+            fill="white" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M10.1484 15.8805C10.1484 15.7221 10.2768 15.5937 10.4352 15.5937L21.3317 15.5937C21.4901 15.5937 21.6185 15.7221 21.6185 15.8805C21.6185 16.0389 21.4901 16.1673 21.3317 16.1673L10.4352 16.1673C10.2768 16.1673 10.1484 16.0389 10.1484 15.8805Z"
+            fill="white" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M10.1484 20.1852C10.1484 20.0268 10.2768 19.8984 10.4352 19.8984L21.3317 19.8984C21.4901 19.8984 21.6185 20.0268 21.6185 20.1852C21.6185 20.3436 21.4901 20.4719 21.3317 20.4719L10.4352 20.4719C10.2768 20.4719 10.1484 20.3436 10.1484 20.1852Z"
+            fill="white" />
+        </svg>
+      </button>
+    </div>
+  </header>
+  <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
+    <div class="container px-6 mx-auto">
+      <div class="flex flex-col">
+        <div class="flex flex-row justify-between items-center mt-8">
+          <a href="#inicio">
+            <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+          </a>
+          <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
+              <path d="M21.4448 21.4479L11.5453 11.5484" stroke="white" stroke-width="0.875" stroke-linecap="round" />
+              <path d="M21.4547 11.5484L11.5552 21.4479" stroke="white" stroke-width="0.875" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <nav class="justify-between gap-4 flex flex-col mt-12 text-white text-[25px]">
+          <a class="font-light" href="#">Que hacemos</a>
+          <a class="font-light" href="#">Servicios</a>
+          <a class="font-light" href="#">
+            Partners
+          </a>
+          <a class="font-light" href="#">Casos de exito</a>
+          <a class="font-light" href="#">Blog</a>
+          <a class="font-light" href="#">Join Us</a>
+          <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2" href="#">Let's
             Partner</a>
         </nav>
-        <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
-            <path fill-rule="evenodd" clip-rule="evenodd"
-              d="M10.1484 11.5836C10.1484 11.4253 10.2768 11.2969 10.4352 11.2969L21.3317 11.2969C21.4901 11.2969 21.6185 11.4253 21.6185 11.5836C21.6185 11.742 21.4901 11.8704 21.3317 11.8704L10.4352 11.8704C10.2768 11.8704 10.1484 11.742 10.1484 11.5836Z"
-              fill="white" />
-            <path fill-rule="evenodd" clip-rule="evenodd"
-              d="M10.1484 15.8805C10.1484 15.7221 10.2768 15.5937 10.4352 15.5937L21.3317 15.5937C21.4901 15.5937 21.6185 15.7221 21.6185 15.8805C21.6185 16.0389 21.4901 16.1673 21.3317 16.1673L10.4352 16.1673C10.2768 16.1673 10.1484 16.0389 10.1484 15.8805Z"
-              fill="white" />
-            <path fill-rule="evenodd" clip-rule="evenodd"
-              d="M10.1484 20.1852C10.1484 20.0268 10.2768 19.8984 10.4352 19.8984L21.3317 19.8984C21.4901 19.8984 21.6185 20.0268 21.6185 20.1852C21.6185 20.3436 21.4901 20.4719 21.3317 20.4719L10.4352 20.4719C10.2768 20.4719 10.1484 20.3436 10.1484 20.1852Z"
-              fill="white" />
-          </svg>
-        </button>
-      </div>
-    </header>
-    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
-      <div class="container px-6 mx-auto">
-        <div class="flex flex-col">
-          <div class="flex flex-row justify-between items-center mt-8">
-            <a href="#inicio">
-              <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
-            </a>
-            <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
-              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="15.8816" cy="15.8816" r="15.8816" fill="#2D3A57" />
-                <path d="M21.4448 21.4479L11.5453 11.5484" stroke="white" stroke-width="0.875" stroke-linecap="round" />
-                <path d="M21.4547 11.5484L11.5552 21.4479" stroke="white" stroke-width="0.875" stroke-linecap="round" />
-              </svg>
-            </button>
-          </div>
-          <nav class="justify-between gap-4 flex flex-col mt-12 text-white text-[25px]">
-            <a class="font-light" href="#">Que hacemos</a>
-            <a class="font-light" href="#">Servicios</a>
-            <a class="font-light" href="#">
-              Partners
-            </a>
-            <a class="font-light" href="#">Casos de exito</a>
-            <a class="font-light" href="#">Blog</a>
-            <a class="font-light" href="#">Join Us</a>
-            <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
-              href="#">Let's
-              Partner</a>
-          </nav>
-          <div class="flex flex-col text-white gap-7 mt-20">
-            <a href="#" class="text-[15px] font-light underline underline-offset-4">+54 351 2950532</a>
-            <a href="#" class="text-[15px] font-light underline underline-offset-4">contacto@jemersoft.com</a>
-            <div class="flex flex-row items-center gap-4">
-              <a href="#" class="text-xs font-normal">Facebook</a>
-              <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
-                  fill="white" />
-              </svg>
-              <a href="#" class="text-xs font-normal">Linkedin</a>
-              <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
-                  fill="white" />
-              </svg>
-              <a href="#" class="text-xs font-normal">Instagram</a>
-            </div>
+        <div class="flex flex-col text-white gap-7 mt-20">
+          <a href="#" class="text-[15px] font-light underline underline-offset-4">+54 351 2950532</a>
+          <a href="#" class="text-[15px] font-light underline underline-offset-4">contacto@jemersoft.com</a>
+          <div class="flex flex-row items-center gap-4">
+            <a href="#" class="text-xs font-normal">Facebook</a>
+            <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
+                fill="white" />
+            </svg>
+            <a href="#" class="text-xs font-normal">Linkedin</a>
+            <svg fill="none" height="3" viewBox="0 0 3 3" width="3" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M1.65341 2.06818C1.44318 2.06818 1.26278 1.9929 1.11222 1.84233C0.961648 1.69176 0.886364 1.51136 0.886364 1.30114C0.886364 1.09091 0.961648 0.910511 1.11222 0.759943C1.26278 0.609375 1.44318 0.534091 1.65341 0.534091C1.86364 0.534091 2.04403 0.609375 2.1946 0.759943C2.34517 0.910511 2.42045 1.09091 2.42045 1.30114C2.42045 1.44034 2.38494 1.56818 2.31392 1.68466C2.24574 1.80114 2.15341 1.89489 2.03693 1.96591C1.9233 2.03409 1.79545 2.06818 1.65341 2.06818Z"
+                fill="white" />
+            </svg>
+            <a href="#" class="text-xs font-normal">Instagram</a>
           </div>
         </div>
       </div>
     </div>
-    <main class="h-full w-full">
-      <section class="bg-[#EEEEEE] py-10 lg:pb-16 font-montserrat">
-        <div class="container px-6 mx-auto flex flex-col">
-          <h1 class="text-[#2D3A57] font-semibold mt-28 text-[90px]">Soluciones</h1>
-        </div>
-      </section>
-      <section class="bg-[#EEEEEE] py-10 lg:pb-16 font-montserrat">
-        <div class="container px-6 mx-auto flex flex-col">
+  </div>
+  <main class="h-full w-full">
+    <section class="bg-[#EEEEEE] py-10 lg:pb-20 font-montserrat">
+      <div class="container px-6 mx-auto flex flex-col">
+        <h1 class="text-[#2D3A57] font-semibold mt-28 text-[40px] lg:text-[90px]">Soluciones</h1>
+      </div>
+    </section>
+    <section class="bg-[#EEEEEE] font-montserrat">
+      <div class="">
+        <div class="mx-auto flex flex-col">
           <ul class="flex flex-wrap items-center w-full">
-            <li class="mr-2 flex-1">
-              <a href="#" aria-current="page"
-                class="w-full gap-2 text-black flex justify-center items-center hover:bg-white py-4 px-4 text-sm font-medium">
-                <img class="w-fit" src="./assets/business-transformation.svg" alt="">
+            <li class="flex-1">
+              <div onclick="toggleTab('1')" id="tab1" aria-current="page"
+                class=" cursor-pointer w-full gap-2 h-[76px] lg:h-[150px] text-black flex flex-col lg:flex-row justify-center items-start lg:items-center bg-white pl-8 lg:pl-[150px] py-4 pr-10 text-[13px] lg:text-3xl font-normal">
+                <img class="w-fit pt-1 lg:pt-0 h-[29px] lg:h-[55px]" src="./assets/business-transformation.svg" alt="">
                 <span class="max-w-[12ch]">Business Transformation</span>
-              </a>
+              </div>
             </li>
-            <li class="mr-2 flex-1">
-              <a href="#"
-                class="w-full gap-2 text-black flex justify-center items-center hover:bg-white py-4 px-4 text-sm font-medium">
-                <img class="w-fit" src="./assets/tech-lab.svg" alt="">
+            <li class="flex-1">
+              <div onclick="toggleTab('2')" id="tab2"
+                class=" cursor-pointer w-full gap-2 h-[76px] lg:h-[150px] text-black flex flex-col lg:flex-row justify-center items-start lg:items-center  bg-[#EEEEEE] py-4 px-4 text-[13px] lg:text-3xl font-normal">
+                <img class="w-fit pt-1 lg:pt-0 h-[29px] lg:h-[55px]" src="./assets/tech-lab.svg" alt="">
                 <span class="max-w-[12ch]">Tech Lab</span>
-              </a>
+              </div>
             </li>
-            <li class="mr-2 flex-1">
-              <a href="#"
-                class="w-full gap-2 text-black flex justify-center items-center hover:bg-white py-4 px-4 text-sm font-medium">
-                <img class="w-fit" src="./assets/company-builder.svg" alt="">
+            <li class="flex-1">
+              <div onclick="toggleTab('3')" id="tab3"
+                class=" cursor-pointer w-full gap-2 h-[76px] lg:h-[150px] text-black flex flex-col lg:flex-row justify-center items-start lg:items-center pr-8 lg:pr-[150px] bg-[#EEEEEE] py-4 pl-10 text-[13px] lg:text-3xl font-normal">
+                <img class="w-fit pt-1 lg:pt-0 h-[29px] lg:h-[55px]" src="./assets/company-builder.svg" alt="">
                 <span class="max-w-[12ch]">Company Builder</span>
-              </a>
+              </div>
             </li>
           </ul>
         </div>
-      </section>
-      <section class="bg-footer-gradient bg-blend-multiply bg-contain font-montserrat text-white">
-        <div class="container px-6 mx-auto flex flex-row items-center justify-between py-9 lg:py-20">
-          <h2 class="font-bold text-[25px] lg:text-[45px] leading-8 lg:leading-normal max-w-[50%] lg:max-w-[20ch]">
-            ¡Empezá tu proyecto
-            con nosotros!
-          </h2>
-          <a href="#"
-            class="border border-white flex justify-center items-center rounded-full w-full max-w-[80px] h-[80px] lg:max-w-[115px] lg:h-[115px]">
-            <img src="./assets/right-arrow-white.svg" alt="Right arrow">
-          </a>
-        </div>
-      </section>
-      <section class="bg-[#1F1F1F] py-10 lg:pb-16 font-montserrat">
-        <div class="container px-6 mx-auto flex flex-col items-center justify-center">
-          <h2 class="text-[25px] lg:text-[35px] text-white">Ver casos de exito</h2>
-          <div class="hidden flex-row justify-center gap-10 mt-14 min-w-max xl:flex">
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-              <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">QUBIK</p>
-                <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
-              </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-              <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">IntegraCard</p>
-                <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
-              </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-              <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">Modyo</p>
-                <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
-              </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-          </div>
-        </div>
-        <div class="container px-6 mx-auto xl:hidden mt-14">
-          <div class="swiper successStoriesSwiper">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-                  <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
-                    <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+        <div class="bg-white">
+          <div class="container px-6 mx-auto xl:max-w-screen-xl">
+            <div id="contentTab1" class="flex flex-col w-full">
+              <p
+                class="font-normal text-[20px] lg:text-[40px] pt-[41px] lg:pt-[104px] pb-[50px] lg:pb-[86px] w-full lg:w-[598px] text-[#2D3A57]">
+                Transformamos
+                digitalmente
+                tu
+                negocio <strong>adaptándonos
+                  a tus necesidades</strong></p>
+              <ul class="mb-[220px]">
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('1')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Digital Assessment</p>
+                    <img id="arrowDown1" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp1" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                    <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                    <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
-              </div>
-              <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-                  <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
-                    <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+                  <div id="item1" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Realizamos un diagnóstico de
+                        cuál
+                        es la madurez
+                        tecnológica de tu
+                        empresa, y proponemos la mejor alternativa en términos
+                        de transformación digital.<br><br>
+
+                        Este Assessment incorpora las mejores prácticas y requerimientos del negocio para identificar
+                        los
+                        gaps
+                        de tu modelo de
+                        negocio.
+
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Esto incluye un análisis de
+                        procesos,
+                        recursos
+                        humanos y
+                        sistemas,
+                        con el
+                        fin de asegurarnos que todo esté alineado a
+                        los objetivos de tu negocio.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                    <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                    <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
-              </div>
-              <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
-                  <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
-                    <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+                </li>
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('2')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Project Discovery</p>
+                    <img id="arrowDown2" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp2" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
-                    <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
-                    <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
-              </div>
+                  <div id="item2" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Es el proceso con el que
+                        iniciamos
+                        cada proyecto
+                        del plan de transformación digital. Consiste en un relevamiento
+                        profundo de los requerimientos y conceptos necesarios para el desarrollo. Nos otorga un
+                        entendimiento pleno y preciso de
+                        tu idea.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Permite visualizar lo que se va a
+                        construir, reducir
+                        retrabajos, incrementar la eficiencia y disminuir costos y tiempos.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 ">
+                  <div onclick="toggleAcordion('3')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <div class="">
+                      <p class="text-[20px] lg:text-[40px] font-semibold">Consultoría</p>
+                      <p class="text-[10px] lg:text-lg font-light">en DevOps, Metodologías Ágiles, Arquitectura
+                    </div>
+                    </p>
+                    <img id="arrowDown3" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp3" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item3" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Te acompañamos en el proceso de
+                        transformación de
+                        tu negocio, basándonos en un relevamiento inicial para el
+                        entendimiento de tus necesidades y diseñando las mejores estrategias acordes a tu empresa.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Combinamos nuestro profundo
+                        conocimiento del negocio
+                        con nuestra visión tecnológica, generando valor a tu empresa y
+                        creando ventajas competitivas que te permita diferenciarte del resto.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class=" text-[15px] lg:text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu
+                          proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div id="contentTab2" class="flex flex-col w-full hidden">
+              <p
+                class="font-normal text-[20px] lg:text-[40px] pt-[41px] lg:pt-[104px] pb-[50px] lg:pb-[86px] w-full lg:w-[598px] text-[#2D3A57]">
+                Diseño e
+                implementación
+                <strong>de soluciones tecnológicas</span>
+              </p>
+              <ul class="mb-[220px]">
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('4')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Product Development</p>
+                    <img id="arrowDown4" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp4" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item4" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Hacemos realidad tu idea de
+                        producto tecnológico
+                        de manera iterativa y eficiente en tiempos y costos. Desarrollamos un
+                        MVP en 90 días, y, luego de ser validado en el mercado, continuamos modificándolo acorde a tus
+                        necesidades, hasta llegar
+                        al ideal.
+
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Nos especializamos en Company
+                        Building: tenemos
+                        experiencia lanzando productos tecnológicos exitosamente. Además, te
+                        ofrecemos asesoramiento en áreas complementarias.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('5')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Enterprise Application</p>
+                    <img id="arrowDown5" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp5" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item5" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Construímos los sistemas y
+                        aplicaciones que
+                        necesites de manera iterativa, incremental y eficiente en tiempos y costos.
+                        <br><br>
+                        De esta manera, podrás encargarte del core de tu negocio. Además, las integramos en el
+                        ecosistema
+                        tecnológico existente.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Permite impulsar la transformación
+                        digital, procesar
+                        gran cantidad de datos, optimizar el management y minimizar la
+                        burocracia.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 ">
+                  <div onclick="toggleAcordion('6')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Cloud services</p>
+                    <img id="arrowDown6" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp6" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item6" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Luego de diagnosticar el estado
+                        de
+                        tu negocio, te
+                        ofrecemos servicios de introducción, adopción, migración u
+                        optimización de tecnologías Cloud. Trabajamos con modelos estandarizados validados por cientos
+                        de
+                        empresas
+                        multinacionales.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Incluir estas tecnologías te
+                        permite
+                        ser sustentable,
+                        aumentar la seguridad, disminuir pérdidas, ahorrar costos e
+                        impulsar la transformación digital.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 ">
+                  <div onclick="toggleAcordion('7')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Cybersecurity</p>
+                    <img id="arrowDown7" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp7" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item7" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Analizamos, diseñamos e
+                        implementamos estrategias
+                        especializadas en ciberseguridad. Te ayudamos a proteger y brindar
+                        confianza durante el proceso de transformación digital.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Permitiendo, por un lado, que tu
+                        empresa pueda
+                        prepararse para el futuro sabiendo que están protegidas adecuadamente
+                        para innovar y, por otro lado, obtener una ventaja competitiva maximizando el aprovechamiento de
+                        la
+                        tecnología para el
+                        negocio a través de una mayor confiabilidad.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="border-b-2 ">
+                  <div onclick="toggleAcordion('8')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Digital Marketing</p>
+                    <img id="arrowDown8" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp8" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                  <div id="item8" class="text-lg hidden w-full flex flex-col items-end pt-9 lg:pt-[91px]">
+                    <div class="w-full lg:w-[702px]">
+                      <p class="  text-[15px] lg:text-lg text-[#363636] mt-2 font-light">Acompañamos la transformación
+                        digital de tu
+                        negocio relevando el branding y los diferentes canales digitales en los
+                        cuales tenés presencia.
+                      </p>
+                      <p class="font-bold text-[15px] lg:text-xl mt-5 text-[#2D3A57]">Luego de un diagnóstico profundo,
+                        que
+                        se trabaja en
+                        conjunto con el cliente, se detectan las oportunidades de mejora y
+                        se proponen las acciones pertinentes a cada negocio. Abarcando así una estrategia 360 que esté
+                        alineada con los
+                        objetivos macro de la empresa.
+                      </p>
+                      <div class="flex mb-10 lg:mb-32 mt-11 text-[#2D3A57]">
+                        <a class="text-xl font-normal underline decoration-solid mr-2" href="">Empezá tu proyecto</a>
+                        <img src="./assets/arrow-left-accordion.svg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div id="contentTab3" class="flex flex-col w-full hidden">
+              <p
+                class="font-normal text-[20px] lg:text-[40px] pt-[41px] lg:pt-[104px] pb-[50px] lg:pb-[86px] w-full lg:w-[598px] text-[#2D3A57]">
+                Potenciamos
+                negocios con
+                nuestras capacidades tecnológicas para <strong>crear o acelerar el crecimiento de
+                  empresas</strong></p>
+              <ul class="mb-[220px]">
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('9')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Titulo</p>
+                    <img id="arrowDown9" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp9" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                </li>
+                <li class="border-b-2">
+                  <div onclick="toggleAcordion('10')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Titulo</p>
+                    <img id="arrowDown10" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp10" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                </li>
+                <li class="border-b-2 ">
+                  <div onclick="toggleAcordion('11')"
+                    class="overflow-hidden h-[72px] lg:h-[123px] flex items-center justify-between cursor-pointer">
+                    <p class="text-[20px] lg:text-[40px] font-semibold">Titulo</p>
+                    <img id="arrowDown11" class="h-7 lg:h-12 inline-block" src="./assets/arrow-down-accordion.svg"
+                      alt="">
+                    <img id="arrowUp11" class=" h-7 lg:h-12 inline-block hidden"
+                      src="./assets/arrow-top-accordion-dark.svg" alt="">
+                  </div>
+                </li>
+              </ul>
             </div>
           </div>
-        </div>
-      </section>
-    </main>
-    <footer class="bg-white font-montserrat h-full">
-      <div
-        class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
-        <a href="#inicio">
-          <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
-        </a>
-        <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
-          <div class="flex flex-col text-2xl h-full">
-            <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+54 351
-              2950532</a>
-            <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+1 XXX
-              XXXXXX</a>
-          </div>
-          <a href="#" class="border-b-[1px] border-b-[#63B3A4] w-fit mt-6 lg:mt-0">contacto@jemersoft.com</a>
-        </div>
-        <div class="flex flex-row justify-start gap-16 lg:gap-0 lg:justify-between mt-12 lg:mt-0">
-          <div class="flex flex-col justify-start lg:justify-between">
-            <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Navegá</p>
-            <nav class="flex flex-col gap-4 h-full">
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Soluciones</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Conocenos</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Casos
-                de exito</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Blog</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Let's
-                Partner</a>
-            </nav>
-            <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs hidden lg:inline">© 2022 Jemersoft. All rights
-              reserved.</p>
-          </div>
-          <div class="flex flex-col mt-0">
-            <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Seguinos</p>
-            <div class="flex flex-col justify-start lg:justify-between gap-4">
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Facebook</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Linkedin</a>
-              <a href="#"
-                class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Instagram</a>
-            </div>
-          </div>
-        </div>
-        <div class="lg:hidden w-full border-t-[.5px] border-t-[#C2C2CA] mt-12">
-          <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs text-center">© 2022 Jemersoft. All rights
-            reserved.</p>
-          <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
-        </div>
-        <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
-          <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
-            <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
-              <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-              <path
-                d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
-                stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-            </svg>
-          </button>
-          <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
       </div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
-    <script>
-      let successStoriesSwiper = new Swiper(".successStoriesSwiper", {
-        slidesPerView: "auto",
-        spaceBetween: 30,
-        // centeredSlides: true,
-      });
-    </script>
-  </body>
+    </section>
+    <section class="bg-footer-gradient bg-blend-multiply bg-contain font-montserrat text-white">
+      <div class="container px-6 mx-auto flex flex-row items-center justify-between py-9-text-lg:py-20">
+        <h2 class="font-bold text-[25px] lg:text-[45px] leading-8 lg:leading-normal max-w-[50%] lg:max-w-[20ch]">
+          ¡Empezá tu proyecto
+          con nosotros!
+        </h2>
+        <a href="#"
+          class="border border-white flex justify-center items-center rounded-full w-full max-w-[80px] h-[80px] lg:max-w-[115px] lg:h-[115px]">
+          <img src="./assets/right-arrow-white.svg" alt="Right arrow">
+        </a>
+      </div>
+    </section>
+    <section class="bg-[#1F1F1F] py-10 lg:pb-16 font-montserrat">
+      <div class="container px-6 mx-auto flex flex-col items-center justify-center">
+        <h2 class="text-[25px] lg:text-[35px] text-white">Ver casos de exito</h2>
+        <div class="hidden flex-row justify-center gap-10 mt-14 min-w-max xl:flex">
+          <article class="flex flex-col justify-between max-w-[368px]">
+            <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+            <div class="mt-9">
+              <p class="text-[25px] font-semibold text-white">QUBIK</p>
+              <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+            </div>
+            <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+              <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+            </a>
+          </article>
+          <article class="flex flex-col justify-between max-w-[368px]">
+            <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+            <div class="mt-9">
+              <p class="text-[25px] font-semibold text-white">IntegraCard</p>
+              <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+            </div>
+            <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+              <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+            </a>
+          </article>
+          <article class="flex flex-col justify-between max-w-[368px]">
+            <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+            <div class="mt-9">
+              <p class="text-[25px] font-semibold text-white">Modyo</p>
+              <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+            </div>
+            <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+              <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+            </a>
+          </article>
+        </div>
+      </div>
+      <div class="container px-6 mx-auto xl:hidden mt-14">
+        <div class="swiper successStoriesSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide max-w-fit">
+              <article class="flex flex-col justify-between w-[368px]">
+                <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <div class="mt-9">
+                  <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                  <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+                </div>
+                <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+                  <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+                </a>
+              </article>
+            </div>
+            <div class="swiper-slide max-w-fit">
+              <article class="flex flex-col justify-between w-[368px]">
+                <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <div class="mt-9">
+                  <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                  <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+                </div>
+                <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+                  <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+                </a>
+              </article>
+            </div>
+            <div class="swiper-slide max-w-fit">
+              <article class="flex flex-col justify-between w-[368px]">
+                <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <div class="mt-9">
+                  <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                  <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
+                </div>
+                <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
+                  <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-white font-montserrat h-full">
+    <div
+      class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
+      <a href="#inicio">
+        <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+      </a>
+      <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
+        <div class="flex flex-col text-2xl h-full">
+          <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+54 351
+            2950532</a>
+          <a class="hover-underline-animation after:bg-[#63B3A4] after:h-[2px] w-fit leading-9" href="#">+1 XXX
+            XXXXXX</a>
+        </div>
+        <a href="#" class="border-b-[1px] border-b-[#63B3A4] w-fit mt-6 lg:mt-0">contacto@jemersoft.com</a>
+      </div>
+      <div class="flex flex-row justify-start gap-16 lg:gap-0 lg:justify-between mt-12 lg:mt-0">
+        <div class="flex flex-col justify-start lg:justify-between">
+          <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Navegá</p>
+          <nav class="flex flex-col gap-4 h-full">
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Soluciones</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Conocenos</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Casos
+              de exito</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm hover-underline-animation after:bg-[#0A142F] after:h-[1px] lg:text-xs w-fit">Blog</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Let's
+              Partner</a>
+          </nav>
+          <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs hidden lg:inline">© 2022 Jemersoft. All rights
+            reserved.</p>
+        </div>
+        <div class="flex flex-col mt-0">
+          <p class="text-sm lg:text-xs mb-4 font-bold inline lg:hidden">Seguinos</p>
+          <div class="flex flex-col justify-start lg:justify-between gap-4">
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Facebook</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Linkedin</a>
+            <a href="#"
+              class="text-[#0A142F]/75 text-sm lg:text-xs w-fit hover-underline-animation after:bg-[#0A142F] after:h-[1px]">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="lg:hidden w-full border-t-[.5px] border-t-[#C2C2CA] mt-12">
+        <p class="text-[#0A142F]/70 mt-6 lg:mt-0 text-sm lg:text-xs text-center">© 2022 Jemersoft. All rights
+          reserved.</p>
+        <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
+      </div>
+      <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
+        <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
+          <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+            <path
+              d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
+              stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+          </svg>
+        </button>
+        <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script>
+    let successStoriesSwiper = new Swiper(".successStoriesSwiper", {
+      slidesPerView: "auto",
+      spaceBetween: 30,
+      // centeredSlides: true,
+    });
+  </script>
+</body>
 
 </html>
