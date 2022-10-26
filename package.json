@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npx tailwindcss -i ./src/styles/input.css -o ./dist/output.css --watch"
+    "build": "npx tailwindcss -i ./src/styles/input.css -o ./dist/output.css --watch"
   },
-  "author": "",
+  "author": "Tahiel Pedevilla",
   "license": "ISC",
   "devDependencies": {
     "tailwindcss": "^3.1.6"
