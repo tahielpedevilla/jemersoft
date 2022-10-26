@@ -1,0 +1,114 @@
+.roundel {
+  position: relative;
+  display: inline-block;
+  width: 118px;
+  height: 118px;
+  border-radius: 100%;
+  border: 2px solid;
+  overflow: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.roundel--flip {
+  transform: scaleX(-1);
+}
+
+.roundel__icon {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 236px;
+  height: 118px;
+  display: flex;
+  transition: transform 0.75s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+  align-items: center;
+}
+
+.roundel__icon .roundel__resting,
+.roundel__icon .roundel__active {
+  max-height: 40%;
+}
+
+.roundel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  transform-origin: top right;
+  right: 100%;
+  width: 240px;
+  height: 100%;
+  transform: skewX(-45deg);
+  background-color: black;
+  transition: transform 0.375s 0.1875s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+}
+
+.roundel-link:hover .roundel::before,
+.roundel-link:focus .roundel::before,
+*:hover>.roundel::before,
+*:focus>.roundel::before {
+  transform: skewX(-45deg) translateX(100%);
+}
+
+.roundel-link:hover .roundel .roundel__icon,
+.roundel-link:focus .roundel .roundel__icon,
+*:hover>.roundel .roundel__icon,
+*:focus>.roundel .roundel__icon {
+  transform: translateX(50%);
+}
+
+.roundel-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+}
+
+.roundel-link .roundel {
+  border-color: #FFFFFF;
+  transition: border-color 0.375s 0.1875s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+}
+
+.roundel-link:hover .roundel {
+  border-color: transparent;
+}
+
+.roundel-link .roundel::before {
+  background: linear-gradient(111.96deg, #2D3A57 21.67%, #2A5873 38%, #26889F 60.93%, #2E8EA0 63.74%, #4BA2A2 75.36%, #5DAFA3 85.43%, #63B3A4 92.76%);
+}
+
+.roundel-link:hover .roundel--disabled.roundel .roundel__icon,
+.roundel-link:focus>.roundel--disabled.roundel .roundel__icon {
+  transform: none;
+}
+
+.roundel--no-hover::before {
+  content: none;
+}
+
+.roundel-link:hover .roundel--no-hover.roundel .roundel__icon,
+.roundel-link:focus>.roundel--no-hover.roundel .roundel__icon {
+  transform: none;
+}
+
+@media (max-width: 1024px) {
+  .roundel {
+    width: 80px;
+    height: 80px;
+  }
+
+  .roundel__icon {
+    top: -2px;
+    right: -2px;
+    width: 160px;
+    height: 80px;
+  }
+
+  .roundel__icon .roundel__resting,
+  .roundel__icon .roundel__active {
+    max-height: 40%;
+  }
+
+  .roundel::before {
+    width: 180px;
+  }
+}

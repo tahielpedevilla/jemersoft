@@ -5,7 +5,7 @@
 }
 
 .hover-underline-animation:after {
-    content: '';
+    content: "";
     position: absolute;
     width: 100%;
     transform: scaleX(0);
@@ -40,8 +40,21 @@
     animation: slide-left 32s linear infinite;
 }
 
+.marquee-contact {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    animation: slide-left 17s linear infinite;
+}
+
 @media (max-width: 600px) {
     .marquee-partners {
+        animation: slide-left 22s linear infinite;
+    }
+}
+
+@media (max-width: 600px) {
+    .marquee-contact {
         animation: slide-left 22s linear infinite;
     }
 }
@@ -55,5 +68,60 @@
     to {
         -webkit-transform: translateX(-100%);
         transform: translateX(-100%);
+    }
+}
+
+/* Header */
+.scroll-up #header,
+.scroll-down #header {
+    background: linear-gradient(111.96deg,
+            #2d3a57 21.67%,
+            #2a5873 38%,
+            #26889f 60.93%,
+            #2e8ea0 63.74%,
+            #4ba2a2 75.36%,
+            #5dafa3 85.43%,
+            #63b3a4 92.76%);
+}
+
+.scroll-up #header-gray,
+.scroll-down #header-gray {
+    background: #eeeeee;
+}
+
+@media (min-width: 1024px) {
+    .scroll-down #header {
+        transform: translate3d(0, -100%, 0);
+        transition: all 0.4s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+        opacity: 0;
+        background-color: transparent;
+    }
+
+    .scroll-down #header-gray {
+        transform: translate3d(0, -100%, 0);
+        transition: all 0.4s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+        opacity: 0;
+        background-color: transparent;
+    }
+
+    .scroll-up #header {
+        transform: none;
+        transition: all 0.25s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+        background: linear-gradient(111.96deg,
+                #2d3a57 21.67%,
+                #2a5873 38%,
+                #26889f 60.93%,
+                #2e8ea0 63.74%,
+                #4ba2a2 75.36%,
+                #5dafa3 85.43%,
+                #63b3a4 92.76%);
+        opacity: 1;
+    }
+
+    .scroll-up #header-gray {
+        transform: none;
+        transition: all 0.25s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+        background: #eeeeee;
+        opacity: 1;
     }
 }

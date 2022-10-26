@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300&family=Montserrat:wght@300;400;500;600;700;800&family=Rubik:wght@700&display=swap"
       rel="stylesheet">
 
     <link href="/dist/output.css" rel="stylesheet">
@@ -28,24 +28,33 @@
 
 
   <body class="antialiased min-h-full">
-    <header class="w-full top-0 left-0 fixed">
+    <header id="header-gray" class="w-full top-0 left-0 fixed z-[100]">
       <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
-        <a href="#inicio">
-          <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+        <a href="index.html#inicio">
+          <img src="./assets/logo.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Soluciones</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="soluciones.html">Soluciones</a>
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Conocenos</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Casos de exito</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="casos-de-exito.html">Casos de exito</a>
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Blog</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Join Us</a>
-          <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
-            Partner</a>
+          <a class="font-montserrat group bg-[#63B3A4] hover:text-white flex items-center justify-center h-[40px] w-[125px] text-sm font-semibold rounded-full text-white"
+            href="#">
+            <span
+              class="group-hover:opacity-100 opacity-0 bg-degradado-js transition-opacity ease-out duration-150 flex items-center justify-center absolute h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+            <span
+              class="group-hover:opacity-0 opacity-100 bg-transparent transition-opacity ease-out duration-150 flex items-center justify-center relative h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+          </a>
         </nav>
         <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -63,11 +72,11 @@
         </button>
       </div>
     </header>
-    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
+    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-[150] font-montserrat hidden lg:hidden" id="menu">
       <div class="container px-6 mx-auto">
         <div class="flex flex-col">
           <div class="flex flex-row justify-between items-center mt-8">
-            <a href="#inicio">
+            <a href="index.html#inicio">
               <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
             </a>
             <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
@@ -84,10 +93,10 @@
             <a class="font-light" href="#">
               Partners
             </a>
-            <a class="font-light" href="#">Casos de exito</a>
+            <a class="font-light" href="casos-de-exito.html">Casos de exito</a>
             <a class="font-light" href="#">Blog</a>
             <a class="font-light" href="#">Join Us</a>
-            <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
+            <a class="max-w-fit hover:bg-degradado-js hover:text-white transition-colors duration-300 ease-in-out text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
               href="#">Let's
               Partner</a>
           </nav>
@@ -125,62 +134,105 @@
       <section class="bg-white -mt-16 pt-10 font-montserrat">
         <div class="container mt-14 px-6 mx-auto">
           <div class="flex flex-row justify-between">
-            <div class="flex flex-row gap-5">
-              <button class="bg-[#2D3A57] px-3 rounded-full">
+            <div class="hidden lg:flex flex-row gap-5">
+              <button class="bg-[#2D3A57] px-3 rounded-full flex items-center justify-center gap-1 flex-row">
                 <span class="text-xs text-white">Todos</span>
-                <span class="text-[9px] text-[#CCCCCC]">351</span>
+                <span class="align-middle text-[9px] text-[#CCCCCC]">351</span>
               </button>
-              <button class="bg-white px-3 rounded-full">
+              <button class="bg-white px-3 rounded-full flex items-center justify-center flex-row gap-1">
                 <span class="text-xs text-black">Tecnologia</span>
-                <span class="text-[9px] text-[#CCCCCC]">23</span>
+                <span class="align-middle text-[9px] text-[#CCCCCC]">23</span>
               </button>
-              <button class="bg-white px-3 rounded-full">
+              <button class="bg-white px-3 rounded-full flex items-center justify-center flex-row gap-1">
                 <span class="text-xs text-black">Categoria</span>
-                <span class="text-[9px] text-[#CCCCCC]">51</span>
+                <span class="align-middle text-[9px] text-[#CCCCCC]">51</span>
               </button>
-              <button class="bg-white px-3 rounded-full">
+              <button class="bg-white px-3 rounded-full flex items-center justify-center flex-row gap-1">
                 <span class="text-xs text-black">Categoria</span>
-                <span class="text-[9px] text-[#CCCCCC]">51</span>
+                <span class="align-middle text-[9px] text-[#CCCCCC]">51</span>
               </button>
-              <button class="bg-white px-3 rounded-full">
+              <button class="bg-white px-3 rounded-full flex items-center justify-center flex-row gap-1">
                 <span class="text-xs text-black">Categoria</span>
-                <span class="text-[9px] text-[#CCCCCC]">51</span>
+                <span class="align-middle text-[9px] text-[#CCCCCC]">51</span>
               </button>
+            </div>
+            <div class="flex lg:hidden flex-row gap-5">
+              <div class="relative inline-block dropdown-novedades"
+                onclick="toggleDropdownNovedades('novedadesDropdown', '.dropdown-novedades')">
+                <input name="category" id="category" type="text" value="Todos" readonly aria-readonly="true"
+                  class="bg-[#2D3A57] -ml-4 top-4 h-8 rounded-full w-[152px] text-white z-20 cursor-pointer focus:border-none focus:outline-none focus:ring-0">
+                <div id="novedadesDropdown" class="p-2 hidden absolute w-[152px] bg-white z-10 rounded-md">
+                  <div class="overflow-y-auto h-[170px] dropdown-content">
+                    <button onclick="updateDropdownInputValueNovedades('Todos')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Todos
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                    <button onclick="updateDropdownInputValueNovedades('Categoria')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Categoria
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                    <button onclick="updateDropdownInputValueNovedades('Tecnologia')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Tecnologia
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                    <button onclick="updateDropdownInputValueNovedades('Categoria')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Categoria
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                    <button onclick="updateDropdownInputValueNovedades('Tecnologia')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Tecnologia
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                    <button onclick="updateDropdownInputValueNovedades('Categoria')"
+                      class="w-full text-[#2D3A57] text-left font-semibold flex flex-row justify-start items-baseline py-[5px] border-b px-2 border-[#E4EDF0]">
+                      Categoria
+                      <span class="text-[9px] text-[#CCCCCC] ml-2">19</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
             </div>
             <button>
               <img src="./assets/search.svg" alt="Search">
             </button>
           </div>
-          <div class="bg-[#FBFBFB] mt-12 flex flex-row items-center justify-between">
-            <img class="flex-1" src="./assets/noticias/transformacion-digital-y-organizaciones-agiles-banner.jpeg"
-              alt="Title">
-            <div class="flex flex-col min-h-full items-center justify-center flex-1">
-              <div>
-                <span class="text-[#63B3A4] text-[15px]">Tecnologia</span>
-                <span>·</span>
-                <span class="text-black text-[15px]">9 JUN 2022</span>
-              </div>
-              <h3 class="text-center mt-4 text-3xl font-semibold">Transformación digital y organizaciones ágiles (I)
-              </h3>
-              <p class="text-black font-light text-[15px] text-center mt-6 max-w-md">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam. Lorem
-                ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam Lorem ipsum
-                dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam.
-              </p>
-              <a class="text-xl text-[#63B3A4] mt-4" href="#">Leer nota</a>
-            </div>
+        </div>
+      </section>
+      <section
+        class="lg:container lg:px-6 lg:mx-auto bg-[#FBFBFB] mt-12 flex flex-col lg:flex-row items-center justify-between">
+        <img class="flex-1 object-cover w-full max-h-[315px] lg:max-h-full"
+          src="./assets/noticias/transformacion-digital-y-organizaciones-agiles-banner.jpeg" alt="Title">
+        <div class="flex flex-col min-h-full items-center justify-center flex-1 px-5 py-6 lg:mt-0">
+          <div class="text-[13px] lg:text-[15px]">
+            <span class="text-[#63B3A4]">Tecnologia</span>
+            <span>·</span>
+            <span class="text-black">9 JUN 2022</span>
           </div>
+          <h3 class="text-center mt-4 text-[25px] lg:text-3xl font-semibold">Transformación digital y organizaciones
+            ágiles (I)
+          </h3>
+          <p class="text-black font-light text-sm lg:text-[15px] text-center px-5 mt-6 max-w-md">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam Lorem ipsum
+            dolor sit amet, consectetur adipiscing elit. Sed nulla iaculis etiam iaculis etiam.
+          </p>
+          <a class="text-[15px] lg:text-xl text-[#63B3A4] mt-4" href="#">Leer nota</a>
         </div>
       </section>
       <section class="bg-white font-montserrat">
         <div class="container mt-16 px-6 mx-auto">
           <div class="flex flex-row justify-between items-center">
             <h3 class="capitalize text-[25px] text-[#2D3A57]">Últimos <strong>articulos</strong></h3>
-            <div class="flex flex-row items-center justify-center">
-              <button class="swiper-button-prev mr-10">
+            <div class="hidden md:flex flex-row items-center justify-center">
+              <button class="swiper-button-prev-novedades mr-10">
                 <img src="./assets/arrow-left-large-gray.svg" alt="Arrow">
               </button>
-              <button class="swiper-button-next">
+              <button class="swiper-button-next-novedades">
                 <img src="./assets/arrow-right-large-green.svg" alt="Arrow">
               </button>
             </div>
@@ -188,11 +240,10 @@
           <div class="swiper lastNewsSwiper mt-8">
             <div class="swiper-wrapper">
               <div class="swiper-slide max-w-fit">
-                <article
-                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                <article class="h-full w-full group relative overflow-hidden z-10">
                   <a href="#"
                     class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
-                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
                     <div class="flex flex-col">
                       <div class="flex flex-row items-center gap-1">
                         <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
@@ -203,14 +254,16 @@
                       </p>
                     </div>
                   </a>
+                  <img
+                    class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                    src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
                 </article>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article
-                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                <article class="h-full w-full group relative overflow-hidden z-10">
                   <a href="#"
                     class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
-                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
                     <div class="flex flex-col">
                       <div class="flex flex-row items-center gap-1">
                         <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
@@ -221,14 +274,16 @@
                       </p>
                     </div>
                   </a>
+                  <img
+                    class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                    src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
                 </article>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article
-                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                <article class="h-full w-full group relative overflow-hidden z-10">
                   <a href="#"
                     class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
-                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
                     <div class="flex flex-col">
                       <div class="flex flex-row items-center gap-1">
                         <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
@@ -239,14 +294,16 @@
                       </p>
                     </div>
                   </a>
+                  <img
+                    class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                    src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
                 </article>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article
-                  class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+                <article class="h-full w-full group relative overflow-hidden z-10">
                   <a href="#"
                     class="bg-transparent hover:bg-[#63B3A4]/40 h-[445px] w-[351px] flex flex-col justify-between px-7 py-6">
-                    <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
+                    <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
                     <div class="flex flex-col">
                       <div class="flex flex-row items-center gap-1">
                         <span class="bg-[#D9D9D9] w-[10px] h-[10px] rounded-full"></span>
@@ -257,19 +314,22 @@
                       </p>
                     </div>
                   </a>
+                  <img
+                    class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                    src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
                 </article>
               </div>
             </div>
+            <div class="swiper-pagination-last-news md:hidden"></div>
           </div>
       </section>
       <section class="bg-white font-montserrat">
-        <div class="container mt-16 px-6 mx-auto">
+        <div class="container mt-16 px-6 mx-auto pb-24 lg:pb-40">
           <h3 class="capitalize text-[25px] text-[#2D3A57]">Algunos <strong>temas de la semana</strong></h3>
-          <div class="grid grid-cols-4 gap-4">
-            <article
-              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles-mobile.jpg')] bg-cover h-full w-full relative">
+          <div class="grid grid-cols-novedades-grid gap-5 mt-8">
+            <article class="h-full w-full group relative overflow-hidden z-10">
               <a href="#"
-                class="bg-transparent bg-cover hover:bg-[#63B3A4]/40 h-[270px] w-[315px] flex flex-col justify-between px-5 py-6">
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
                 <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
                 <div class="flex flex-col">
                   <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
@@ -278,11 +338,142 @@
                   </p>
                 </div>
               </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
             </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+            <article class="h-full w-full group relative overflow-hidden z-10">
+              <a href="#"
+                class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] flex flex-col justify-between px-7 py-6">
+                <p class="font-manrope text-xs text-white">9 de Jun, 2022 · 10 min de lectura</p>
+                <div class="flex flex-col">
+                  <span class="bg-white rounded-full text-xs w-fit px-3 py-1">Tecnologia</span>
+                  <p class="text-white font-manrope text-[25px] font-bold mt-4 leading-8">
+                    Transformación digital y organizaciones ágiles
+                  </p>
+                </div>
+              </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute w-full h-full top-0 -z-10"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
+            </article>
+          </div>
+          <div class="flex flex-row mt-12 gap-2 w-full items-center justify-center">
+            <a href="#"
+              class="flex items-center justify-center border border-[#919EAB] bg-[#919EAB] h-8 w-8 rounded-[4px]">
+              <!-- Disabled: bg-[#919EAB] border-[#919EAB] -->
+              <img src="./assets/arrow-pagination-prev.svg" alt="Arrow">
+            </a>
+            <div class="flex flex-row gap-2">
+              <a href="#"
+                class="border border-[#5DAFA3] text-[#5DAFA3] h-8 w-8 rounded-[4px] flex justify-center items-center font-bold">1</a>
+              <!-- Active: class="border border-[#5DAFA3] text-[#5DAFA3] h-8 w-8" -->
+              <a href="#"
+                class="border border-[#DFE3E8] h-8 w-8 rounded-[4px] flex justify-center items-center font-bold">2</a>
+              <a href="#"
+                class="border border-[#DFE3E8] h-8 w-8 rounded-[4px] flex justify-center items-center font-bold">...</a>
+              <a href="#"
+                class="border border-[#DFE3E8] h-8 w-8 rounded-[4px] flex justify-center items-center font-bold">9</a>
+              <a href="#"
+                class="border border-[#DFE3E8] h-8 w-8 rounded-[4px] flex justify-center items-center font-bold">10</a>
+            </div>
+            <a href="#" class="flex items-center justify-center border border-[#DFE3E8] h-8 w-8 rounded-[4px]">
+              <img src="./assets/arrow-pagination-next.svg" alt="Arrow">
+            </a>
           </div>
         </div>
       </section>
-      <section class="bg-footer-gradient bg-blend-multiply bg-contain font-montserrat text-white">
+      <section class="bg-degradado-js bg-blend-multiply bg-contain font-montserrat text-white">
         <div class="container px-6 mx-auto flex flex-col lg:flex-row justify-between py-9 lg:py-16">
           <h2 class="font-bold text-[25px] lg:text-[35px] leading-8 lg:leading-normal">
             Suscribite a nuestras novedades
@@ -302,7 +493,7 @@
     <footer class="bg-white font-montserrat h-full">
       <div
         class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
-        <a href="#inicio">
+        <a href="index.html#inicio">
           <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
@@ -352,14 +543,15 @@
           <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
         <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
-          <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
+          <a href="#inicio" type="button"
+            class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
             <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
               <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
               <path
                 d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
                 stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
             </svg>
-          </button>
+          </a>
           <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
       </div>
@@ -368,12 +560,15 @@
     <script>
       let lastNewsSwiper = new Swiper(".lastNewsSwiper", {
         navigation: {
-          nextEl: ".swiper-button-next",
-          prevEl: ".swiper-button-prev",
+          nextEl: ".swiper-button-next-novedades",
+          prevEl: ".swiper-button-prev-novedades",
         },
         slidesPerView: "auto",
         spaceBetween: 45,
         freeMode: true,
+        pagination: {
+          el: ".swiper-pagination-last-news",
+        },
       });
     </script>
   </body>

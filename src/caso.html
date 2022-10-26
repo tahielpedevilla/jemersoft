@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300&family=Montserrat:wght@300;400;500;600;700;800&family=Rubik:wght@700&display=swap"
       rel="stylesheet">
 
     <link href="/dist/output.css" rel="stylesheet">
@@ -28,24 +28,33 @@
 
 
   <body class="antialiased min-h-full">
-    <header class="w-full top-0 left-0 fixed">
+    <header id="header-gray" class="w-full top-0 left-0 fixed z-[100]">
       <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
-        <a href="#inicio">
-          <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
+        <a href="index.html#inicio">
+          <img src="./assets/logo.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Soluciones</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="soluciones.html">Soluciones</a>
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Conocenos</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Casos de exito</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="casos-de-exito.html">Casos de exito</a>
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Blog</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-[#2D3A57] text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Join Us</a>
-          <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
-            Partner</a>
+          <a class="font-montserrat group bg-[#63B3A4] hover:text-white flex items-center justify-center h-[40px] w-[125px] text-sm font-semibold rounded-full text-white"
+            href="#">
+            <span
+              class="group-hover:opacity-100 opacity-0 bg-degradado-js transition-opacity ease-out duration-150 flex items-center justify-center absolute h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+            <span
+              class="group-hover:opacity-0 opacity-100 bg-transparent transition-opacity ease-out duration-150 flex items-center justify-center relative h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+          </a>
         </nav>
         <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -63,11 +72,11 @@
         </button>
       </div>
     </header>
-    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
+    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-[150] font-montserrat hidden lg:hidden" id="menu">
       <div class="container px-6 mx-auto">
         <div class="flex flex-col">
           <div class="flex flex-row justify-between items-center mt-8">
-            <a href="#inicio">
+            <a href="index.html#inicio">
               <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
             </a>
             <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
@@ -84,10 +93,10 @@
             <a class="font-light" href="#">
               Partners
             </a>
-            <a class="font-light" href="#">Casos de exito</a>
+            <a class="font-light" href="casos-de-exito.html">Casos de exito</a>
             <a class="font-light" href="#">Blog</a>
             <a class="font-light" href="#">Join Us</a>
-            <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
+            <a class="max-w-fit hover:bg-degradado-js hover:text-white transition-colors duration-300 ease-in-out text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
               href="#">Let's
               Partner</a>
           </nav>
@@ -116,28 +125,29 @@
     <main class="h-full w-full">
       <section class="bg-[#EEEEEE] pt-10 font-montserrat">
         <div class="container px-6 mx-auto flex flex-col">
-          <h1 class="text-[#2D3A57] font-semibold mt-28 text-[90px]">QUBIK</h1>
+          <h1 class="text-[#2D3A57] font-semibold mt-28 text-[40px] lg:text-[90px]">QUBIK</h1>
         </div>
       </section>
-      <section class="bg-white -mt-14 py-10 lg:pb-16 font-montserrat">
-        <div class="container px-6 mx-auto flex flex-col">
-          <p class="w-2/4 self-end mt-6">
+      <section class="bg-white -mt-8 lg:-mt-14 py-10 lg:pb-16 font-montserrat">
+        <div class="container px-6 mx-auto flex flex-col text-[15px] lg:text-[22px]">
+          <p class="lg:w-2/4 self-end mt-6">
             Es <strong>una startup cordobesa que ofrece soluciones tecnológicas de logística </strong> a todo tipo de
-            empresas y
-            emprendedores.
+            empresas y emprendedores.
           </p>
-          <p class="w-2/4 self-end mt-4">
+          <p class="lg:w-2/4 self-end mt-4">
             Junto a distintas compañías de transporte, <strong>ha entregado más de 20.000 paquetes en todo el
               país.</strong>
           </p>
         </div>
-        <img class="w-full bg-cover mt-16" src="./assets/banner-qubik.jpeg" alt="Banner QUBIK">
-        <div class="container px-6 py-20 mx-auto flex flex-row gap-48">
-          <h5 class="flex-1 text-[35px] font-semibold text-[#2D3A57]">Es <strong>una startup cordobesa que ofrece
-              soluciones
-              tecnológicas de logística</strong> a todo tipo de empresas y emprendedores.
+        <img class="w-full object-cover h-80 lg:h-full bg-cover mt-16" src="./assets/banner-qubik.jpeg"
+          alt="Banner QUBIK">
+        <div class="container px-6 lg:py-20 py-12 mx-auto flex flex-col lg:flex-row lg:gap-48">
+          <h5 class="flex-1 text-xl lg:text-[35px] leading-[27px] lg:leading-10 font-semibold text-[#2D3A57]">Es
+            <strong>una startup
+              cordobesa que
+              ofrece soluciones tecnológicas de logística</strong> a todo tipo de empresas y emprendedores.
           </h5>
-          <div class="flex-1 flex flex-col gap-5 mt-40">
+          <div class="flex-1 flex flex-col gap-5 mt-10 lg:mt-40">
             <p><strong>Junto a distintias compañías de transporte, ha entregado más de 20.000 paquetes en todo el
                 país.</strong></p>
             <p>Posee una plataforma sencilla y eficiente en la que vendedores pueden centralizar e integrar todas las
@@ -153,33 +163,35 @@
             </p>
           </div>
         </div>
-        <img class="w-full bg-cover mt-16" src="./assets/banner-qubik.jpeg" alt="Banner QUBIK">
+        <img class="w-full bg-cover mt-0 lg:mt-16" src="./assets/banner-qubik.jpeg" alt="Banner QUBIK">
         <div class="container px-6 mx-auto flex flex-col">
-          <div class="flex flex-row py-20">
-            <h5 class="flex-1 text-[35px] font-semibold text-[#2D3A57]">
+          <div class="flex flex-col lg:flex-row py-12 lg:py-20">
+            <h5 class="flex-1 text-[25px] lg:text-[35px] font-semibold text-[#2D3A57]">
               Nuestra estrategia
             </h5>
             <div class="flex-1 flex flex-col gap-5 mt-12">
               <p>
+                Trabajamos con Qubik desde sus inicios.
                 <strong>
-                  Trabajamos con Qubik desde sus inicios. Cocreamos su MVP en tan solo 3 meses y actualmente, nos
+                  Co-creamos su MVP en tan solo 3 meses y actualmente, nos
                   encontramos en proceso de desarrollo de lo que será la aplicación final.
                 </strong>
               </p>
             </div>
           </div>
-          <div class="flex flex-row gap-6">
+          <div class="flex flex-col lg:flex-row gap-6">
             <img src="./assets/rectangle-1.jpeg" class="bg-cover w-full" alt="">
             <img src="./assets/rectangle-1.jpeg" class="bg-cover w-full" alt="">
           </div>
-          <div class="flex flex-row py-20">
-            <h5 class="flex-1 text-[35px] font-semibold text-[#2D3A57]">
+          <div class="flex flex-col lg:flex-row py-12 lg:py-20">
+            <h5 class="flex-1 text-[25px] lg:text-[35px] font-semibold text-[#2D3A57]">
               Equipo asignado
             </h5>
             <div class="flex-1 flex flex-col gap-5 mt-12">
               <p>
+                Asignamos un equio de profesionales que trabaja diariamente de manera exclusiva con Qubik,
                 <strong>
-                  Asignamos un equio de profesionales que trabaja diariamente de manera exclusiva con Qubik, atendiendo
+                  atendiendo
                   sus necesidades y contribuyendo al logro de sus objetivos.
                 </strong>
               </p>
@@ -191,82 +203,112 @@
         <div class="container px-6 mx-auto flex flex-col items-center justify-center">
           <h2 class="text-[25px] lg:text-[35px] text-white">Ver casos de exito</h2>
           <div class="hidden flex-row justify-center gap-10 mt-14 min-w-max xl:flex">
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                <p class="text-[25px] font-semibold text-white">TEST</p>
                 <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
+            </a>
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">IntegraCard</p>
+                <p class="text-[25px] font-semibold text-white">TEST</p>
                 <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
+            </a>
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-white">Modyo</p>
+                <p class="text-[25px] font-semibold text-white">TEST</p>
                 <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
+              </div>
+            </a>
           </div>
         </div>
         <div class="container px-6 mx-auto xl:hidden mt-14">
           <div class="swiper successStoriesSwiper">
             <div class="swiper-wrapper">
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
+                  <div class="h-[462px] overflow-hidden">
+                    <img
+                      class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                      src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                  </div>
                   <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                    <p class="text-[25px] font-semibold text-white">TEST</p>
                     <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div
+                    class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
+                  <div class="h-[462px] overflow-hidden">
+                    <img
+                      class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                      src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                  </div>
                   <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                    <p class="text-[25px] font-semibold text-white">TEST</p>
                     <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div
+                    class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
-                  <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
+                  <div class="h-[462px] overflow-hidden">
+                    <img
+                      class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                      src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+                  </div>
                   <div class="mt-9">
-                    <p class="text-[25px] font-semibold text-white">QUBIK</p>
+                    <p class="text-[25px] font-semibold text-white">TEST</p>
                     <p class="text-white mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div
+                    class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
@@ -276,7 +318,7 @@
     <footer class="bg-white font-montserrat h-full">
       <div
         class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
-        <a href="#inicio">
+        <a href="index.html#inicio">
           <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
@@ -326,14 +368,15 @@
           <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
         <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
-          <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
+          <a href="#inicio" type="button"
+            class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
             <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
               <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
               <path
                 d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
                 stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
             </svg>
-          </button>
+          </a>
           <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
       </div>

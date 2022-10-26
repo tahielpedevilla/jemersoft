@@ -9,13 +9,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300&family=Rubik:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300&family=Montserrat:wght@300;400;500;600;700;800&family=Rubik:wght@700&display=swap"
       rel="stylesheet">
 
     <link href="/dist/output.css" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
 
+    <link rel="stylesheet" href="./styles/roundel.css">
     <link rel="stylesheet" href="./styles/custom.css">
     <link rel="stylesheet" href="./styles/all-animation.css">
 
@@ -26,26 +27,34 @@
   </head>
 
 
-
   <body class="antialiased min-h-full">
-    <header class="w-full top-0 left-0 fixed">
+    <header id="header" class="w-full top-0 left-0 fixed z-[100]">
       <div class="flex flex-row justify-between items-center px-6 container mx-auto py-8 lg:py-4">
-        <a href="#inicio">
+        <a href="index.html#inicio">
           <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <nav class="flex-row items-center justify-between gap-8 hidden lg:flex">
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Soluciones</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-white text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="soluciones.html">Soluciones</a>
+          <a class="text-white text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Conocenos</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
-            href="#">Casos de exito</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-white text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
+            href="casos-de-exito.html">Casos de exito</a>
+          <a class="text-white text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Blog</a>
-          <a class="text-white text-sm font-semibold border-b-[1px] border-b-transparent font-montserrat hover:border-b-[#63B3A4]"
+          <a class="text-white text-sm font-semibold font-montserrat hover-underline-animation after:bg-[#63B3A4] after:h-[1px]"
             href="#">Join Us</a>
-          <a class="font-montserrat text-sm font-semibold bg-[#63B3A4] px-4 py-2 rounded-full text-white" href="#">Let's
-            Partner</a>
+          <a class="font-montserrat group bg-[#63B3A4] hover:text-white flex items-center justify-center h-[40px] w-[125px] text-sm font-semibold rounded-full text-white"
+            href="#">
+            <span
+              class="group-hover:opacity-100 opacity-0 bg-degradado-js transition-opacity ease-out duration-150 flex items-center justify-center absolute h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+            <span
+              class="group-hover:opacity-0 opacity-100 bg-transparent transition-opacity ease-out duration-150 flex items-center justify-center relative h-[40px] w-[125px] rounded-full">
+              Let’s Partner
+            </span>
+          </a>
         </nav>
         <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -63,11 +72,11 @@
         </button>
       </div>
     </header>
-    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-50 font-montserrat hidden lg:hidden" id="menu">
+    <div class="bg-[#2D3A57] h-screen w-full fixed top-0 right-0 z-[150] font-montserrat hidden lg:hidden" id="menu">
       <div class="container px-6 mx-auto">
         <div class="flex flex-col">
           <div class="flex flex-row justify-between items-center mt-8">
-            <a href="#inicio">
+            <a href="index.html#inicio">
               <img src="./assets/logo-white.svg" class="w-[121px] h-[17px] lg:w-[209px] lg:h-[29px]" alt="Logo">
             </a>
             <button onclick="toggleMenu()" type="button" class="block lg:hidden menu-button">
@@ -84,10 +93,10 @@
             <a class="font-light" href="#">
               Partners
             </a>
-            <a class="font-light" href="#">Casos de exito</a>
+            <a class="font-light" href="casos-de-exito.html">Casos de exito</a>
             <a class="font-light" href="#">Blog</a>
             <a class="font-light" href="#">Join Us</a>
-            <a class="max-w-fit text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
+            <a class="max-w-fit hover:bg-degradado-js hover:text-white transition-colors duration-350 ease-in-out text-[19px] font-light bg-[#63B3A4] px-4 py-1 rounded-full text-white mt-2"
               href="#">Let's
               Partner</a>
           </nav>
@@ -114,9 +123,16 @@
       </div>
     </div>
     <main class="h-full w-full">
-      <section id="inicio" class="font-montserrat text-white pt-60 pb-20 bg-hero-home bg-cover bg-no-repeat bg-center">
-        <div class="px-6 container mx-auto flex justify-center items-center flex-col">
-          <h1 class="text-[25px] lg:text-[50px] leading-none max-w-2xl text-center">Toda transformación digital comienza
+      <section id="inicio"
+        class="relative font-montserrat text-white pt-60 pb-20 bg-hero-home bg-fixed bg-cover bg-no-repeat bg-center overflow-hidden">
+        <div id="heroHomeGradient"
+          class="absolute bg-degradado-js top-0 mix-blend-multiply h-screen w-screen z-10 bg-cover bg-no-repeat -translate-x-full transition-transform duration-700 ease-in-out">
+        </div>
+        <!-- <img src="./assets/hero-gradient.svg" alt="Hero gradient" id="heroHomeGradient"
+          class="absolute top-0 object-cover mix-blend-multiply h-full w-full z-10 -translate-x-full transition-transform duration-700 ease-in-out"> -->
+        <div class="px-6 container mx-auto flex justify-center items-center flex-col relative z-20">
+          <h1 class="text-[25px] lg:text-[50px] leading-none max-w-2xl text-center">Toda transformación digital
+            comienza
             con
             una conexión
             humana.
@@ -140,50 +156,53 @@
         <div class="px-6 container mx-auto mt-12 hidden xl:flex justify-center">
           <div class="flex flex-row gap-8 lg:gap-20">
             <article
-              class="h-[404px] w-[326px] item flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+              class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
               <div class="flex flex-col items-center text-center">
                 <img src="./assets/carousel-dart.svg" alt="Dart" class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
+                <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-4 font-extrabold">
                   Business Transformation
                 </strong>
-                <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                <p
+                  class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-4 lg:max-w-[238px] max-w-[191px]">
                   Transformamos digitalmente tu negocio adaptándonos a tus necesidades
                 </p>
               </div>
-              <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+              <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                 <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
               </a>
             </article>
             <article
-              class="h-[404px] w-[326px] item flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+              class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
               <div class="flex flex-col items-center text-center">
                 <img src="./assets/carousel-window.svg" alt="Window" class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
+                <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-8 font-extrabold">
                   Tech Lab
                 </strong>
-                <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                <p
+                  class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-8 lg:max-w-[257px] max-w-[193px]">
                   Diseñamos e implementamos las mejores soluciones tecnológicas
                 </p>
               </div>
-              <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+              <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                 <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
               </a>
             </article>
             <article
-              class="h-[404px] w-[326px] item flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+              class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
               <div class="flex flex-col items-center text-center">
                 <img src="./assets/carousel-hands.svg" alt="Hands" class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
-                  Company Builder
+                <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-4 font-extrabold">
+                  Company <br> Builder
                 </strong>
-                <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                <p
+                  class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-4 lg:max-w-[277px] max-w-[193px]">
                   Potenciamos tu negocio con nuestras capacidades tecnológicas para crear o acelerar el crecimiento de
                   nuevas empresas
                 </p>
               </div>
-              <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+              <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                 <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
               </a>
@@ -195,17 +214,18 @@
             <div class="swiper-wrapper">
               <div class="swiper-slide max-w-fit">
                 <article
-                  class="h-[404px] min-w-full w-[326px] flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+                  class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
                   <div class="flex flex-col items-center text-center">
                     <img src="./assets/carousel-dart.svg" alt="Dart" class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                    <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
+                    <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-4 font-extrabold">
                       Business Transformation
                     </strong>
-                    <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                    <p
+                      class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-4 lg:max-w-[238px] max-w-[191px]">
                       Transformamos digitalmente tu negocio adaptándonos a tus necesidades
                     </p>
                   </div>
-                  <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+                  <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                     <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
                   </a>
@@ -213,18 +233,19 @@
               </div>
               <div class="swiper-slide max-w-fit">
                 <article
-                  class="h-[404px] min-w-full w-[326px] flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+                  class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
                   <div class="flex flex-col items-center text-center">
                     <img src="./assets/carousel-window.svg" alt="Window"
                       class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                    <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
+                    <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-8 font-extrabold">
                       Tech Lab
                     </strong>
-                    <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                    <p
+                      class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-8 lg:max-w-[257px] max-w-[193px]">
                       Diseñamos e implementamos las mejores soluciones tecnológicas
                     </p>
                   </div>
-                  <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+                  <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                     <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
                   </a>
@@ -232,20 +253,21 @@
               </div>
               <div class="swiper-slide max-w-fit">
                 <article
-                  class="h-[404px] min-w-full w-[326px] flex flex-col items-center justify-between pt-12 pb-6 border border-[#2D3A57] rounded-[23px]">
+                  class="h-[319px] w-[248px] lg:h-[404px] lg:w-[326px] item flex flex-col items-center justify-between pt-5 lg:pt-12 pb-4 lg:pb-8 border border-[#2D3A57] rounded-[23px]">
                   <div class="flex flex-col items-center text-center">
                     <img src="./assets/carousel-hands.svg" alt="Hands"
                       class="w-[78px] h-[78px] lg:w-[94px] lg:h-[94px]">
-                    <strong class="text-[20px] lg:text-[20px] max-w-[218px] mt-4 font-extrabold">
-                      Company Builder
+                    <strong class="text-[20px] leading-tight lg:text-[25px] max-w-[218px] mt-4 font-extrabold">
+                      Company <br> Builder
                     </strong>
-                    <p class="text-[13px] lg:text-[15px] mt-4 max-w-[238px]">
+                    <p
+                      class="text-[13px] leading-[17px] lg:leading-[19px] lg:text-[15px] mt-4 lg:max-w-[277px] max-w-[193px]">
                       Potenciamos tu negocio con nuestras capacidades tecnológicas para crear o acelerar el crecimiento
                       de
                       nuevas empresas
                     </p>
                   </div>
-                  <a href="#" class="flex flex-row gap-6 transition-all hover:gap-2 items-center justify-center">
+                  <a href="#" class="flex flex-row gap-4 transition-all hover:gap-2 items-center justify-center">
                     <span class="text-[#63B3A4] font-light text-xs lg:text-[15px]">Leer más</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
                   </a>
@@ -259,42 +281,42 @@
       <section class="bg-white font-montserrat relative shadow-[0_4px_30px_0_rgba(0,0,0,0.1)] md:hidden"
         style="box-shadow: 0px 4px 30px 0px #0000001A;">
         <div class="pb-2 pt-6 flex justify-center flex-col items-center">
-          <h2 class="text-xs lg:text-base leading-7">Nuestros Partners</h2>
+          <h2 class="text-xs lg:text-base leading-7 font-semibold">Nuestros Partners</h2>
           <div class="marquee">
             <div class="marquee-inner" aria-hidden="true">
               <div class="marquee-partners">
-                <img class="h-min Marquee-tag" src="./assets/partners/aument.jpg" alt="Aument">
-                <img class="h-min Marquee-tag" src="./assets/partners/belca.jpg" alt="Belca">
-                <img class="h-min Marquee-tag" src="./assets/partners/consorfy.jpg" alt="Consorfy">
-                <img class="h-min Marquee-tag" src="./assets/partners/delta.jpg" alt="Delta">
-                <img class="h-min Marquee-tag" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
-                <img class="h-min Marquee-tag" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
-                <img class="h-min Marquee-tag" src="./assets/partners/evoltis.jpg" alt="Evoltis">
-                <img class="h-min Marquee-tag" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/modyo.jpg" alt="Modyo">
-                <img class="h-min Marquee-tag" src="./assets/partners/moova.jpg" alt="Moova">
-                <img class="h-min Marquee-tag" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
-                <img class="h-min Marquee-tag" src="./assets/partners/qubik.jpg" alt="Qubik">
-                <img class="h-min Marquee-tag" src="./assets/partners/samply.jpg" alt="Samply">
-                <img class="h-min Marquee-tag" src="./assets/partners/utn.jpg" alt="UTN">
+                <img class="h-min" src="./assets/partners/aument.jpg" alt="Aument">
+                <img class="h-min" src="./assets/partners/belca.jpg" alt="Belca">
+                <img class="h-min" src="./assets/partners/consorfy.jpg" alt="Consorfy">
+                <img class="h-min" src="./assets/partners/delta.jpg" alt="Delta">
+                <img class="h-min" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
+                <img class="h-min" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
+                <img class="h-min" src="./assets/partners/evoltis.jpg" alt="Evoltis">
+                <img class="h-min" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
+                <img class="h-min" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
+                <img class="h-min" src="./assets/partners/modyo.jpg" alt="Modyo">
+                <img class="h-min" src="./assets/partners/moova.jpg" alt="Moova">
+                <img class="h-min" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
+                <img class="h-min" src="./assets/partners/qubik.jpg" alt="Qubik">
+                <img class="h-min" src="./assets/partners/samply.jpg" alt="Samply">
+                <img class="h-min" src="./assets/partners/utn.jpg" alt="UTN">
               </div>
               <div class="marquee-partners">
-                <img class="h-min Marquee-tag" src="./assets/partners/aument.jpg" alt="Aument">
-                <img class="h-min Marquee-tag" src="./assets/partners/belca.jpg" alt="Belca">
-                <img class="h-min Marquee-tag" src="./assets/partners/consorfy.jpg" alt="Consorfy">
-                <img class="h-min Marquee-tag" src="./assets/partners/delta.jpg" alt="Delta">
-                <img class="h-min Marquee-tag" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
-                <img class="h-min Marquee-tag" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
-                <img class="h-min Marquee-tag" src="./assets/partners/evoltis.jpg" alt="Evoltis">
-                <img class="h-min Marquee-tag" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/modyo.jpg" alt="Modyo">
-                <img class="h-min Marquee-tag" src="./assets/partners/moova.jpg" alt="Moova">
-                <img class="h-min Marquee-tag" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
-                <img class="h-min Marquee-tag" src="./assets/partners/qubik.jpg" alt="Qubik">
-                <img class="h-min Marquee-tag" src="./assets/partners/samply.jpg" alt="Samply">
-                <img class="h-min Marquee-tag" src="./assets/partners/utn.jpg" alt="UTN">
+                <img class="h-min" src="./assets/partners/aument.jpg" alt="Aument">
+                <img class="h-min" src="./assets/partners/belca.jpg" alt="Belca">
+                <img class="h-min" src="./assets/partners/consorfy.jpg" alt="Consorfy">
+                <img class="h-min" src="./assets/partners/delta.jpg" alt="Delta">
+                <img class="h-min" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
+                <img class="h-min" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
+                <img class="h-min" src="./assets/partners/evoltis.jpg" alt="Evoltis">
+                <img class="h-min" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
+                <img class="h-min" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
+                <img class="h-min" src="./assets/partners/modyo.jpg" alt="Modyo">
+                <img class="h-min" src="./assets/partners/moova.jpg" alt="Moova">
+                <img class="h-min" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
+                <img class="h-min" src="./assets/partners/qubik.jpg" alt="Qubik">
+                <img class="h-min" src="./assets/partners/samply.jpg" alt="Samply">
+                <img class="h-min" src="./assets/partners/utn.jpg" alt="UTN">
               </div>
             </div>
           </div>
@@ -304,7 +326,7 @@
         <div class="container px-6 mx-auto">
           <div class="flex-col flex justify-center items-start lg:items-center">
             <div class="flex-col lg:flex-row flex justify-between gap-0 lg:gap-20">
-              <h5 class="lg:text-[35px] text-xl flex-1 font-bold">
+              <h5 class="lg:text-[35px] text-xl lg:leading-[40px] leading-[25px] flex-1 font-bold">
                 En <span class="text-[#63B3A4]">Jemersoft</span>, creemos que las soluciones tecnológicas resultan de
                 entender las necesidades humanas.
               </h5>
@@ -319,34 +341,93 @@
               </p>
             </div>
             <ul
-              class="flex flex-col lg:flex-row gap-12 lg:gap-16 mt-20 lg:mt-24 justify-between items-start lg:items-center">
-              <li class="flex-1">
-                <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
-                <p class="text-[22px] mt-3 font-medium">Nos <strong>involucramos al 100%</strong></p>
+              class="flex flex-col flex-1 lg:flex-none h-[450px] lg:flex-row gap-12 lg:gap-16 mt-20 lg:mt-24 justify-between items-start lg:items-start">
+              <li
+                class="flex-1 hover:bg-white hover:text-black focus:bg-white focus:text-black p-4 rounded-xl group h-full hover:h-[360px] min-w-[280px] focus:h-[360px] flex flex-col justify-between">
+                <div>
+                  <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
+                  <p class="text-[22px] mt-3 leading-[28px] font-medium">Nos <strong>involucramos al 100%</strong></p>
+                </div>
+                <p class="text-xs mt-4 md:mt-0 leading-[13px] hidden group-hover:block">
+                  Nos caracterizamos por comprometernos a fondo con nuestros partners, nos ponemos la camiseta:
+                  interiorizamos sus objetivos y necesidades, nos afecta cuando sus cosas van mal y celebramos sus
+                  logros. Estamos convencidos de que sólo podemos alcanzar el éxito si ellos lo hacen y, por eso,
+                  conformamos un mismo equipo desde el minuto cero.
+                </p>
+                <button
+                  class="flex-row self-start md:hidden flex mt-2 group-hover:hidden md:mt-0 transition-all gap-2 items-center justify-center">
+                  <span class="font-light text-xs lg:text-[15px]">Leer más</span>
+                  <img src="./assets/arrow-down-white.svg" class="max-w-[18px]" alt="Right arrow">
+                </button>
               </li>
-              <li class="flex-1">
-                <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
-                <p class="text-[22px] mt-3 font-medium">Nuestro <strong>equipo lo es todo</strong></p>
+              <li
+                class="flex-1 hover:bg-white hover:text-black focus:bg-white focus:text-black p-4 rounded-xl group h-full hover:h-[360px] min-w-[280px] focus:h-[360px] flex flex-col justify-between">
+                <div>
+                  <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
+                  <p class="text-[22px] mt-3 leading-[28px] font-medium">Nuestro <strong>equipo lo es todo</strong></p>
+                </div>
+                <p class="text-xs mt-4 md:mt-0 leading-[13px] hidden group-hover:block">
+                  Nuestro equipo es mucho más que personas que trabajan en Jemersoft: buscamos caminar juntos a lo largo
+                  de cada proceso, aún arriesgándonos a tomar el camino equivocado. Para nosotros, es invaluable que nos
+                  elijan para desarrollar sus potenciales y, por ello, construimos día a día entre todos un ambiente
+                  laboral en el que deseen permanecer y crecer.
+                </p>
+                <button
+                  class="flex-row self-start md:hidden flex mt-2 group-hover:hidden md:mt-0 transition-all gap-2 items-center justify-center">
+                  <span class="font-light text-xs lg:text-[15px]">Leer más</span>
+                  <img src="./assets/arrow-down-white.svg" class="max-w-[18px]" alt="Right arrow">
+                </button>
               </li>
-              <li class="flex-1">
-                <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
-                <p class="text-[22px] mt-3 font-medium">Combinación justa entre <strong>profesionalismo y
-                    flexibilidad</strong></p>
+              <li
+                class="flex-1 hover:bg-white hover:text-black focus:bg-white focus:text-black p-4 rounded-xl group h-full hover:h-[360px] min-w-[280px] focus:h-[360px] flex flex-col justify-between">
+                <div>
+                  <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
+                  <p class="text-[22px] mt-3 leading-[28px] font-medium">Combinación justa entre <strong>profesionalismo
+                      y
+                      flexibilidad</strong></p>
+                </div>
+                <p class="text-xs mt-4 md:mt-0 leading-[13px] hidden group-hover:block">
+                  La combinación entre flexibilidad y profesionalismo es lo que nos caracteriza y define: está presente
+                  en el corazón de cada equipo, en la relación con nuestros partners y en la toma de decisiones
+                  importantes. Proyectamos una empresa cercana y distendida, que al mismo tiempo sea sólida, estable y
+                  organizada. Nos enorgullece considerarnos y que nos perciban de esta manera: la agilidad, el orden y
+                  la calidad profesional, son nuestro norte.
+                </p>
+                <button
+                  class="flex-row self-start md:hidden flex mt-2 group-hover:hidden md:mt-0 transition-all gap-2 items-center justify-center">
+                  <span class="font-light text-xs lg:text-[15px]">Leer más</span>
+                  <img src="./assets/arrow-down-white.svg" class="max-w-[18px]" alt="Right arrow">
+                </button>
               </li>
-              <li class="flex-1">
-                <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
-                <p class="text-[22px] mt-3 font-medium">Formamos <strong>relaciones duraderas</strong></p>
+              <li
+                class="flex-1 hover:bg-white hover:text-black focus:bg-white focus:text-black p-4 rounded-xl group h-full hover:h-[360px] min-w-[280px] focus:h-[360px] flex flex-col justify-between">
+                <div>
+                  <img height="30" width="30" src="./assets/circle-ok.svg" alt="Circle ok">
+                  <p class="text-[22px] mt-3 leading-[28px] font-medium">Formamos <strong>relaciones duraderas</strong>
+                </div>
+                </p>
+                <p class="text-xs mt-4 md:mt-0 leading-[13px] hidden group-hover:block">
+                  Pensamos en grande y a largo plazo para conformar vínculos duraderos y estables con nuestros partners.
+                  Atendemos sus demandas de mayor prioridad, pero también tomamos riesgos y apostamos al futuro
+                  considerando integralmente cada negocio. A la hora de involucrarnos, medimos el éxito de nuestras
+                  relaciones por su calidad y no en los márgenes.
+                </p>
+                <button
+                  class="flex-row self-start md:hidden flex mt-2 group-hover:hidden md:mt-0 transition-all gap-2 items-center justify-center">
+                  <span class="font-light text-xs lg:text-[15px]">Leer más</span>
+                  <img src="./assets/arrow-down-white.svg" class="max-w-[18px]" alt="Right arrow">
+                </button>
               </li>
             </ul>
             <ul
-              class="flex flex-col lg:flex-row mt-24 items-center w-full lg:w-fit justify-between lg:items-stretch lg:mt-56 ">
+              class="flex flex-col lg:flex-row mt-24 items-center w-full lg:w-fit justify-between lg:items-stretch lg:mt-0">
               <li
                 class="flex flex-col gap-3 w-full lg:w-fit justify-start border-b border-white lg:border-b-0 lg:border-r border-dashed lg:px-14 mt-8 pb-8 lg:pb-0 lg:mt-0">
                 <img src="./assets/elipse-team.svg" alt="Elipse" height="13" width="13">
                 <h5 class="font-rubik text-7xl text-[#63B3A4] max-w-[256px]">
                   180%
                 </h5>
-                <p class="lg:text-sm text-lg max-w-[256px]"><strong>crecimiento</strong> en un año</p>
+                <p class="lg:text-sm text-[18px] leading-5 max-w-[256px]"><strong>crecimiento</strong> en un año</p>
               </li>
               <li
                 class="flex flex-col gap-3 w-full lg:w-fit justify-start border-b border-white lg:border-b-0 lg:border-r border-dashed lg:px-14 mt-8 pb-8 lg:pb-0 lg:mt-0">
@@ -354,7 +435,8 @@
                 <h5 class="font-rubik text-7xl text-[#63B3A4] max-w-[256px]">
                   50%
                 </h5>
-                <p class="lg:text-sm text-lg max-w-[256px]"> de los líderes son <strong>mujeres</strong></p>
+                <p class="lg:text-sm text-[18px] leading-5 max-w-[256px]"> de los líderes son <strong>mujeres</strong>
+                </p>
               </li>
               <li
                 class="flex flex-col gap-3 w-full lg:w-fit justify-start border-b border-white lg:border-b-0 lg:border-r border-dashed lg:px-14 mt-8 pb-8 lg:pb-0 lg:mt-0">
@@ -362,7 +444,8 @@
                 <h5 class="font-rubik text-7xl text-[#63B3A4] max-w-[256px]">
                   30%
                 </h5>
-                <p class="lg:text-sm text-lg max-w-[256px]">de <strong>permanencia de los colaboradores</strong> es un
+                <p class="lg:text-sm text-[18px] leading-5 max-w-[256px]">de <strong>permanencia de los
+                    colaboradores</strong> es un
                   30% mayor al
                   de la
                   industria</p>
@@ -372,7 +455,8 @@
                 <h5 class="font-rubik text-7xl text-[#63B3A4] max-w-[256px]">
                   +20
                 </h5>
-                <p class="lg:text-sm text-lg max-w-[256px]"><strong>proyectos</strong> en diferentes industrias</p>
+                <p class="lg:text-sm text-[18px] leading-5 max-w-[256px]"><strong>proyectos</strong> en diferentes
+                  industrias</p>
               </li>
             </ul>
           </div>
@@ -380,7 +464,7 @@
       </section>
       <section class="font-montserrat py-20 bg-[#1F1F1F] text-white">
         <h2 class="text-center text-3xl">Conocé nuestro <strong>management team</strong></h2>
-        <div class="px-6 container mx-auto mt-12">
+        <div class="px-6 container mx-auto mt-12 hidden lg:block">
           <div class="swiper teamSwiper">
             <div class="swiper-wrapper">
               <div class="swiper-slide max-w-fit">
@@ -465,46 +549,131 @@
             <div class="swiper-pagination-team"></div>
           </div>
         </div>
+        <div class="px-6 container mx-auto mt-12 lg:hidden">
+          <div class="swiper teamSwiperMobile">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+              <div class="swiper-slide max-w-fit">
+                <article class="w-full h-full flex flex-col items-center">
+                  <div class="w-[217px] h-[217px] rounded-full overflow-hidden">
+                    <img src="./assets/team/franco-bostico.jpg" alt="Franco Bostico" class="">
+                  </div>
+                  <div class="flex flex-col items-center mt-6">
+                    <strong class="text-xl">Franco Bostico</strong>
+                    <small class="font-medium text-[15px] leading-[18px]">Socio Fundador</small>
+                    <p class="font-light text-[15px] leading-[18px]">Technology Director</p>
+                  </div>
+                  <img src="./assets/linkedin-icon-white.svg" alt="Linkedin" class="mt-4">
+                </article>
+              </div>
+            </div>
+            <div class="swiper-pagination-team-mobile"></div>
+          </div>
+        </div>
       </section>
       <section class="bg-white font-montserrat relative shadow-[0_4px_30px_0_rgba(0,0,0,0.1)] hidden md:block"
         style="box-shadow: 0px 4px 30px 0px #0000001A;">
         <div class="pb-2 pt-6 flex justify-center flex-col items-center">
-          <h2 class="text-base leading-7">Nuestros Partners</h2>
+          <h2 class="text-base leading-7 font-semibold">Nuestros Partners</h2>
           <div class="marquee">
             <div class="marquee-inner" aria-hidden="true">
               <div class="marquee-partners">
-                <img class="h-min Marquee-tag" src="./assets/partners/aument.jpg" alt="Aument">
-                <img class="h-min Marquee-tag" src="./assets/partners/belca.jpg" alt="Belca">
-                <img class="h-min Marquee-tag" src="./assets/partners/consorfy.jpg" alt="Consorfy">
-                <img class="h-min Marquee-tag" src="./assets/partners/delta.jpg" alt="Delta">
-                <img class="h-min Marquee-tag" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
-                <img class="h-min Marquee-tag" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
-                <img class="h-min Marquee-tag" src="./assets/partners/evoltis.jpg" alt="Evoltis">
-                <img class="h-min Marquee-tag" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/modyo.jpg" alt="Modyo">
-                <img class="h-min Marquee-tag" src="./assets/partners/moova.jpg" alt="Moova">
-                <img class="h-min Marquee-tag" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
-                <img class="h-min Marquee-tag" src="./assets/partners/qubik.jpg" alt="Qubik">
-                <img class="h-min Marquee-tag" src="./assets/partners/samply.jpg" alt="Samply">
-                <img class="h-min Marquee-tag" src="./assets/partners/utn.jpg" alt="UTN">
+                <img class="h-min" src="./assets/partners/aument.jpg" alt="Aument">
+                <img class="h-min" src="./assets/partners/belca.jpg" alt="Belca">
+                <img class="h-min" src="./assets/partners/consorfy.jpg" alt="Consorfy">
+                <img class="h-min" src="./assets/partners/delta.jpg" alt="Delta">
+                <img class="h-min" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
+                <img class="h-min" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
+                <img class="h-min" src="./assets/partners/evoltis.jpg" alt="Evoltis">
+                <img class="h-min" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
+                <img class="h-min" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
+                <img class="h-min" src="./assets/partners/modyo.jpg" alt="Modyo">
+                <img class="h-min" src="./assets/partners/moova.jpg" alt="Moova">
+                <img class="h-min" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
+                <img class="h-min" src="./assets/partners/qubik.jpg" alt="Qubik">
+                <img class="h-min" src="./assets/partners/samply.jpg" alt="Samply">
+                <img class="h-min" src="./assets/partners/utn.jpg" alt="UTN">
               </div>
               <div class="marquee-partners">
-                <img class="h-min Marquee-tag" src="./assets/partners/aument.jpg" alt="Aument">
-                <img class="h-min Marquee-tag" src="./assets/partners/belca.jpg" alt="Belca">
-                <img class="h-min Marquee-tag" src="./assets/partners/consorfy.jpg" alt="Consorfy">
-                <img class="h-min Marquee-tag" src="./assets/partners/delta.jpg" alt="Delta">
-                <img class="h-min Marquee-tag" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
-                <img class="h-min Marquee-tag" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
-                <img class="h-min Marquee-tag" src="./assets/partners/evoltis.jpg" alt="Evoltis">
-                <img class="h-min Marquee-tag" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
-                <img class="h-min Marquee-tag" src="./assets/partners/modyo.jpg" alt="Modyo">
-                <img class="h-min Marquee-tag" src="./assets/partners/moova.jpg" alt="Moova">
-                <img class="h-min Marquee-tag" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
-                <img class="h-min Marquee-tag" src="./assets/partners/qubik.jpg" alt="Qubik">
-                <img class="h-min Marquee-tag" src="./assets/partners/samply.jpg" alt="Samply">
-                <img class="h-min Marquee-tag" src="./assets/partners/utn.jpg" alt="UTN">
+                <img class="h-min" src="./assets/partners/aument.jpg" alt="Aument">
+                <img class="h-min" src="./assets/partners/belca.jpg" alt="Belca">
+                <img class="h-min" src="./assets/partners/consorfy.jpg" alt="Consorfy">
+                <img class="h-min" src="./assets/partners/delta.jpg" alt="Delta">
+                <img class="h-min" src="./assets/partners/dinocloud.jpg" alt="Dino Cloud">
+                <img class="h-min" src="./assets/partners/el-arreo.jpg" alt="El Arreo">
+                <img class="h-min" src="./assets/partners/evoltis.jpg" alt="Evoltis">
+                <img class="h-min" src="./assets/partners/hello-brand.jpg" alt="Hello Brand">
+                <img class="h-min" src="./assets/partners/konecta.jpg" alt="Konecta Brand">
+                <img class="h-min" src="./assets/partners/modyo.jpg" alt="Modyo">
+                <img class="h-min" src="./assets/partners/moova.jpg" alt="Moova">
+                <img class="h-min" src="./assets/partners/nuevo-centro.jpg" alt="Nuevo Centro Shopping">
+                <img class="h-min" src="./assets/partners/qubik.jpg" alt="Qubik">
+                <img class="h-min" src="./assets/partners/samply.jpg" alt="Samply">
+                <img class="h-min" src="./assets/partners/utn.jpg" alt="UTN">
               </div>
             </div>
           </div>
@@ -514,97 +683,128 @@
         <div class="container px-6 mx-auto flex flex-col items-center justify-center">
           <h2 class="text-[25px] lg:text-[35px] text-[#2D3A57]">Casos de <strong>exito</strong></h2>
           <div class="hidden flex-row justify-center gap-10 mt-14 min-w-max xl:flex">
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-[#2D3A57]">QUBIK</p>
+                <p class="text-[25px] font-semibold text-[#2D3A57]">TEST</p>
                 <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
+            </a>
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-[#2D3A57]">IntegraCard</p>
+                <p class="text-[25px] font-semibold text-[#2D3A57]">TEST</p>
                 <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
-            <article class="flex flex-col justify-between max-w-[368px]">
-              <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
+            </a>
+            <a href="#" class="group flex flex-col justify-between w-[368px]">
+              <div class="h-[462px] overflow-hidden">
+                <img
+                  class="object-cover group-hover:scale-[1.03] transition-transform ease-in-out duration-300 h-full w-full"
+                  src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
+              </div>
               <div class="mt-9">
-                <p class="text-[25px] font-semibold text-[#2D3A57]">Modyo</p>
+                <p class="text-[25px] font-semibold text-[#2D3A57]">TEST</p>
                 <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
               </div>
-              <a href="#" class="flex flex-row gap-2 items-center mt-8">
+              <div
+                class="flex flex-row gap-4 transition-all ease-in-out duration-300 group-hover:gap-2 items-center mt-8">
                 <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                 <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-              </a>
-            </article>
+              </div>
+            </a>
           </div>
         </div>
         <div class="container px-6 mx-auto xl:hidden mt-14">
           <div class="swiper successStoriesSwiper">
             <div class="swiper-wrapper">
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
                   <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
                   <div class="mt-9">
                     <p class="text-[25px] font-semibold text-[#2D3A57]">QUBIK</p>
                     <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div class="flex flex-row gap-4 transition-all group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
                   <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
                   <div class="mt-9">
                     <p class="text-[25px] font-semibold text-[#2D3A57]">QUBIK</p>
                     <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div class="flex flex-row gap-4 transition-all group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
               <div class="swiper-slide max-w-fit">
-                <article class="flex flex-col justify-between w-[368px]">
+                <a href="#" class="group flex flex-col justify-between w-[368px]">
                   <img class="h-[462px]" src="./assets/caso-de-exito-1.jpeg" alt="Caso de exito - aca va el nombre">
                   <div class="mt-9">
                     <p class="text-[25px] font-semibold text-[#2D3A57]">QUBIK</p>
                     <p class="text-[#2D3A57] mt-2">Co-creamos su MVP y desarrollos lo que será su APP final</p>
                   </div>
-                  <a href="#" class="flex flex-row gap-2 items-center mt-8">
+                  <div class="flex flex-row gap-4 transition-all group-hover:gap-2 items-center mt-8">
                     <span class="text-[#63B3A4] font-medium text-[15px] lg:text-[15px] uppercase">Ver</span>
                     <img src="./assets/right-arrow.svg" class="max-w-[18px]" alt="Right arrow">
-                  </a>
-                </article>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
         </div>
         <div class="mt-16 flex items-center justify-center">
-          <a class="bg-[#2D3A57] text-white px-14 py-4 rounded-full text-base font-light" href="#ver-todos">Ver
-            todos</a>
+          <a class="bg-[#2D3A57] flex flex-row justify-between items-center text-white group px-8 lg:px-12 h-[50px] rounded-full text-sm font-light btn-secondary"
+            href="#ver-todos">
+            <span>Ver todos</span>
+            <img src="./assets/right-arrow-white.svg"
+              class="max-h-[18px] group-hover:ml-2 -ml-4 opacity-0 group-hover:opacity-100 ease-in-out duration-300 transition-all"
+              alt="Arrow">
+          </a>
         </div>
       </section>
       <section class="py-14 bg-[#1F1F1F] text-white">
         <div class="container px-6 mx-auto flex flex-col items-center">
           <h2 class="font-montserrat lg:text-3xl text-[25px]">Let’s <strong>Partner</strong></h2>
         </div>
-        <div class="overflow-hidden max-w-full mt-8">
-          <p class="-ml-8 text-[#D3D3D3]/30 uppercase font-manrope text-[120px] lg:text-[153px]">hola@jemersoft.com</p>
+        <div class="marquee">
+          <div class="marquee-inner" aria-hidden="true">
+            <div class="marquee-contact">
+              <p class="text-[#D3D3D3]/30 uppercase font-manrope text-[120px] lg:text-[153px] pl-[1ch]">
+                hola@jemersoft.com
+              </p>
+            </div>
+            <div class="marquee-contact">
+              <p class="text-[#D3D3D3]/30 uppercase font-manrope text-[120px] lg:text-[153px] pl-[1ch]">
+                hola@jemersoft.com
+              </p>
+            </div>
+          </div>
         </div>
         <div class="container px-6 mx-auto flex flex-col items-center font-montserrat">
           <div class="flex flex-col lg:flex-row justify-between w-full mt-4 lg:mt-12">
@@ -621,12 +821,12 @@
                 class="focus:border-b focus:border-b-white focus:border-transparent focus:outline-none focus:ring-0 pl-0 bg-[#1F1F1F] border-b border-b-white border-transparent placeholder:text-[#F4F4F4]">
               <input required type="text" name="email" id="email" placeholder="Email"
                 class="focus:border-b focus:border-b-white focus:border-transparent focus:outline-none focus:ring-0 pl-0 bg-[#1F1F1F] border-b border-b-white border-transparent placeholder:text-[#F4F4F4]">
-              <div class="dropdown" onclick="toggleDropdown()">
+              <div class="dropdown-contact" onclick="toggleDropdownContacto('dropdown-list', '.dropdown-contact')">
                 <input required name="reason" id="reason" type="text" placeholder="Motivo de consulta" readonly
                   aria-readonly="true"
                   class="cursor-pointer w-full focus:border-b focus:border-b-white focus:border-transparent focus:outline-none focus:ring-0 pl-0 bg-[#1F1F1F] border-b border-b-white border-transparent placeholder:text-[#F4F4F4]">
-                <ul class="mt-1 dropdown-list bg-[#1F1F1F] hidden">
-                  <li onclick=" updateDropdownInputValue('Business Transformation')"
+                <ul class="mt-1 bg-[#1F1F1F] hidden" id="dropdown-list">
+                  <li onclick="updateDropdownInputValue('Business Transformation')"
                     class="text-sm border flex items-center px-5 py-4 cursor-pointer hover:bg-[#F7F7F7] hover:text-[#2D3A57] font-medium">
                     Business Transformation
                   </li>
@@ -648,8 +848,14 @@
                 class="focus:border-b focus:border-b-white focus:border-transparent focus:outline-none focus:ring-0 pl-0 bg-[#1F1F1F] border-b border-b-white border-transparent resize-y max-h-64 min-h-[100px] h-28 placeholder:text-[#F4F4F4]"
                 name="message" id="message" placeholder="Comentarios"></textarea>
               <button type="submit"
-                class="w-[174px] lg:w-[208px] h-[50px] mt-8 bg-white text-[#1F1F1F] rounded-full">Enviar
-                consulta</button>
+                class="flex items-center justify-center w-[174px] lg:w-[208px] group h-[50px] mt-8 bg-white text-[#1F1F1F] rounded-full">
+                <span
+                  class="group-hover:opacity-100 text-white opacity-0 bg-degradado-js transition-opacity ease-out duration-200 flex items-center justify-center absolute h-[50px] w-[175px] lg:w-[209px] rounded-full">Enviar
+                  consulta</span>
+                <span
+                  class="group-hover:opacity-0 opacity-100 bg-transparent transition-opacity ease-out duration-200 flex items-center justify-center relative h-[50px] w-[175px] lg:w-[209px] rounded-full">Enviar
+                  consulta</span>
+              </button>
             </form>
           </div>
         </div>
@@ -659,8 +865,7 @@
           <h2 class="text-[35px] text-[#2D3A57]">Últimas <strong>noticias</strong></h2>
           <h3 class="text-center text-[15px]">Entérate de todo lo que está pasando en el ecosistema Jemersoft</h3>
           <div class="lg:flex hidden flex-row justify-center gap-10 mt-14 min-w-max snap-x">
-            <article
-              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+            <article class="h-full w-full group relative overflow-hidden z-10">
               <a href="#"
                 class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] w-[262px] flex flex-col justify-between px-7 py-6">
                 <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
@@ -674,9 +879,11 @@
                   </p>
                 </div>
               </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute top-0 -z-10 h-full w-full"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
             </article>
-            <article
-              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+            <article class="h-full w-full group relative overflow-hidden z-10">
               <a href="#"
                 class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] w-[262px] flex flex-col justify-between px-7 py-6">
                 <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
@@ -690,9 +897,11 @@
                   </p>
                 </div>
               </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute top-0 -z-10 h-full w-full"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
             </article>
-            <article
-              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+            <article class="h-full w-full group relative overflow-hidden z-10">
               <a href="#"
                 class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] w-[262px] flex flex-col justify-between px-7 py-6">
                 <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
@@ -706,9 +915,11 @@
                   </p>
                 </div>
               </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute top-0 -z-10 h-full w-full"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
             </article>
-            <article
-              class="bg-[url('/src/assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg')] bg-cover h-full w-full relative">
+            <article class="h-full w-full group relative overflow-hidden z-10">
               <a href="#"
                 class="bg-transparent hover:bg-[#63B3A4]/40 h-[332px] w-[262px] flex flex-col justify-between px-7 py-6">
                 <time datetime="26-05-2022" class="font-manrope text-xs text-white">26/05/2022</time>
@@ -722,6 +933,9 @@
                   </p>
                 </div>
               </a>
+              <img
+                class="group-hover:scale-[1.03] transition-transform ease-in-out duration-300 absolute top-0 -z-10 h-full w-full"
+                src="./assets/noticias/transformacion-digital-y-organizaciones-agiles.jpeg" alt="">
             </article>
           </div>
         </div>
@@ -793,18 +1007,43 @@
           </div>
         </div>
         <div class="mt-16 flex items-center justify-center">
-          <a class="bg-[#2D3A57] text-white px-14 py-4 rounded-full text-base font-light" href="#ver-todos">Ver
-            todos</a>
+          <a class="bg-[#2D3A57] flex flex-row justify-between items-center text-white group px-8 lg:px-12 h-[50px] rounded-full text-sm font-light btn-secondary"
+            href="#ver-todos">
+            <span>Ver todos</span>
+            <img src="./assets/right-arrow-white.svg"
+              class="max-h-[18px] group-hover:ml-2 -ml-4 opacity-0 group-hover:opacity-100 ease-in-out duration-300 transition-all"
+              alt="Arrow">
+          </a>
         </div>
       </section>
-      <section class="bg-footer-gradient bg-blend-multiply bg-contain font-montserrat text-white">
+      <section class="bg-degradado-js bg-blend-multiply bg-contain font-montserrat text-white">
         <div class="container px-6 mx-auto flex flex-row items-center justify-between py-9 lg:py-20">
-          <h2 class="font-bold text-[25px] lg:text-[45px] leading-8 lg:leading-normal max-w-[50%] lg:max-w-[20ch]">
+          <h2 class="font-bold text-[25px] lg:text-[45px] leading-[30px] lg:leading-[47px] max-w-[50%] lg:max-w-[20ch]">
             Sumate al desafío de trabajar con nosotros
           </h2>
-          <a href="#"
-            class="border border-white flex justify-center items-center rounded-full w-full max-w-[80px] h-[80px] lg:max-w-[115px] lg:h-[115px]">
-            <img src="./assets/right-arrow-white.svg" alt="Right arrow">
+          <a href="#" class="roundel-link">
+            <span class="roundel">
+              <span class="roundel__icon">
+                <svg width="100%" height="100%" class="roundel__resting" viewBox="0 0 44 44" fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M25.3882 34.1725C25.0508 33.8092 25.0719 33.2411 25.4352 32.9038L37.2949 21.8912L25.4352 10.8786C25.0719 10.5412 25.0508 9.97317 25.3882 9.60985C25.7256 9.24654 26.2936 9.2255 26.6569 9.56287L39.2251 21.2333C39.408 21.4032 39.512 21.6415 39.512 21.8912C39.512 22.1408 39.408 22.3792 39.2251 22.549L26.6569 34.2195C26.2936 34.5568 25.7256 34.5358 25.3882 34.1725Z"
+                    fill="#FFFFFF" />
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M37.7165 21.8912C37.7165 22.387 37.3146 22.7889 36.8188 22.7889L4.50059 22.7889C4.00478 22.7889 3.60286 22.387 3.60286 21.8911C3.60286 21.3953 4.00478 20.9934 4.50059 20.9934L36.8188 20.9934C37.3146 20.9934 37.7165 21.3954 37.7165 21.8912Z"
+                    fill="#FFFFFF" />
+                </svg>
+                <svg width="100%" height="100%" class="roundel__active" viewBox="0 0 44 44" fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M25.3882 34.1725C25.0508 33.8092 25.0719 33.2411 25.4352 32.9038L37.2949 21.8912L25.4352 10.8786C25.0719 10.5412 25.0508 9.97317 25.3882 9.60985C25.7256 9.24654 26.2936 9.2255 26.6569 9.56287L39.2251 21.2333C39.408 21.4032 39.512 21.6415 39.512 21.8912C39.512 22.1408 39.408 22.3792 39.2251 22.549L26.6569 34.2195C26.2936 34.5568 25.7256 34.5358 25.3882 34.1725Z"
+                    fill="#FFFFFF" />
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M37.7165 21.8912C37.7165 22.387 37.3146 22.7889 36.8188 22.7889L4.50059 22.7889C4.00478 22.7889 3.60286 22.387 3.60286 21.8911C3.60286 21.3953 4.00478 20.9934 4.50059 20.9934L36.8188 20.9934C37.3146 20.9934 37.7165 21.3954 37.7165 21.8912Z"
+                    fill="#FFFFFF" />
+                </svg>
+              </span>
+            </span>
           </a>
         </div>
       </section>
@@ -812,7 +1051,7 @@
     <footer class="bg-white font-montserrat h-full">
       <div
         class="container px-6 mx-auto pt-12 pb-4 lg:pt-16 lg:pb-16 flex flex-col lg:flex-row lg:justify-between h-full min-h-[400px] lg:min-h-[540px]">
-        <a href="#inicio">
+        <a href="index.html#inicio">
           <img src="./assets/logo.svg" class="w-[188px] h-[26px] lg:w-[209px] lg:h-[29px]" alt="Logo">
         </a>
         <div class="flex flex-col justify-start lg:justify-between mt-12 lg:mt-0">
@@ -862,14 +1101,15 @@
           <p class="mb-4 text-xs text-center text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
         <div class="flex-col hidden items-end lg:flex lg:justify-between mt-12 lg:mt-0">
-          <button type="button" class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
+          <a href="#inicio" type="button"
+            class="bg-[#63B3A4] w-[52px] h-[52px] flex justify-center items-center rounded-full">
             <svg fill="none" height="19" viewBox="0 0 14 19" width="14" xmlns="http://www.w3.org/2000/svg">
               <path d="M7 2L7 18" stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
               <path
                 d="M13 8L7.40964 1.1978C7.35845 1.13563 7.2955 1.08584 7.22497 1.05174C7.15443 1.01764 7.07793 1 7.00055 1C6.92316 1 6.84666 1.01764 6.77612 1.05174C6.70559 1.08584 6.64264 1.13563 6.59145 1.1978L0.999999 8"
                 stroke="white" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
             </svg>
-          </button>
+          </a>
           <p class="text-xs text-[#0A142F]/70">By <a href="#">Bravo Agency</a></p>
         </div>
       </div>
@@ -879,7 +1119,6 @@
       let solutionsSwiper = new Swiper(".solutionsSwiper", {
         slidesPerView: "auto",
         spaceBetween: 30,
-        // centeredSlides: true,
         pagination: {
           el: ".swiper-pagination-solutions",
         },
@@ -887,11 +1126,28 @@
 
       let teamSwiper = new Swiper(".teamSwiper", {
         slidesPerView: "auto",
-        spaceBetween: 40,
-        // centeredSlides: true,
-        // freeMode: true,
+        spaceBetween: 120,
+        loop: true,
+        autoplay: {
+          delay: 3500,
+          disableOnInteraction: true,
+        },
         pagination: {
           el: ".swiper-pagination-team",
+        },
+      });
+
+      let teamSwiperMobile = new Swiper(".teamSwiperMobile", {
+        slidesPerView: "auto",
+        spaceBetween: 40,
+        loop: true,
+        centeredSlides: true,
+        autoplay: {
+          delay: 3500,
+          disableOnInteraction: true,
+        },
+        pagination: {
+          el: ".swiper-pagination-team-mobile",
         },
       });
 
@@ -905,8 +1161,6 @@
       let lastNewsSwiper = new Swiper(".lastNewsSwiper", {
         slidesPerView: "auto",
         spaceBetween: 40,
-        // centeredSlides: true,
-        // freeMode: true,
         pagination: {
           el: ".swiper-pagination-last-news",
         },
